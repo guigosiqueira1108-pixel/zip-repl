@@ -1,0 +1,14 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "g4y4qZqeHpPVCGTCJ_vHB"
+uri = "file://artifacts/dinamicas-cientificas/src/assets/images/product-mockup.png"
+type = "image"
+title = "3D digital book mockup"
+
+[[generated]]
+id = "lHumX2HFH9-TbjMTZu8Ea"
+uri = "file://artifacts/dinamicas-cientificas/src/assets/images/children-science.png"
+type = "image"
+title = "Happy children science experiment"

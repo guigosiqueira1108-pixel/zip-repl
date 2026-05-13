@@ -1,0 +1,233 @@
+Crie uma página de vendas MODERNA, altamente persuasiva e visualmente bonita para um produto digital infantil chamado:
+
++100 Dinâmicas Científicas para Crianças
+
+A página deve ser MUITO mais profissional, emocional e visual do que a página atual.
+
+OBJETIVO:
+A página deve converter mães, pais e professoras que querem:
+
+tirar as crianças do celular;
+estimular aprendizado;
+incentivar criatividade;
+proporcionar diversão educativa.
+
+ESTILO VISUAL:
+
+colorido;
+divertido;
+educativo;
+moderno;
+visual infantil premium;
+elementos científicos;
+aparência profissional;
+muito parecido com páginas de produtos infantis virais.
+
+PALETA:
+
+azul vibrante;
+amarelo;
+roxo;
+branco;
+detalhes coloridos.
+
+ELEMENTOS VISUAIS:
+
+ícones científicos;
+foguetes;
+tubos de ensaio;
+estrelas;
+planetas;
+moléculas;
+partículas;
+elementos infantis modernos.
+
+TIPOGRAFIA:
+
+moderna;
+forte;
+divertida;
+altamente legível.
+
+A página deve ser:
+
+responsiva;
+otimizada para mobile;
+carregamento rápido;
+com animações suaves;
+botões chamativos;
+efeitos modernos;
+aparência premium.
+ESTRUTURA DA PÁGINA
+HERO SECTION
+
+Adicionar:
+
+headline forte;
+subheadline;
+mockup 3D do produto;
+botão CTA;
+selo de acesso imediato;
+elementos animados.
+
+HEADLINE:
+“+100 Dinâmicas que tornam o aprendizado 5x mais interessante e criativo para qualquer jovem”
+
+SUBHEADLINE:
+“Atividades educativas, experiências divertidas e desafios científicos usando materiais simples que você já tem em casa.”
+
+BOTÃO:
+“QUERO ACESSO IMEDIATO”
+
+Adicionar:
+
+estrelas de avaliação;
+texto de segurança;
+acesso vitalício.
+SECTION PROBLEMA
+
+Criar uma sessão emocional falando:
+
+crianças presas no celular;
+dificuldade de encontrar atividades educativas;
+falta de criatividade;
+pais cansados de telas.
+
+Adicionar cards modernos com ícones.
+
+SECTION SOLUÇÃO
+
+Mostrar que o produto resolve isso através de:
+
+ciência divertida;
+aprendizado brincando;
+experiências práticas;
+atividades educativas.
+
+Adicionar mockups modernos.
+
+SECTION O QUE A CRIANÇA VAI APRENDER
+
+Criar cards modernos:
+
+criatividade;
+lógica;
+curiosidade;
+coordenação;
+raciocínio;
+aprendizado.
+SECTION O QUE VOCÊ RECEBE
+
+Adicionar cards premium para:
+
++100 Dinâmicas Científicas
+Experimentos Divertidos
+Passo a Passo Simples
+Materiais Fáceis
+Explicações Científicas
+Arquivo Digital
+SECTION BÔNUS
+
+Criar uma área PREMIUM destacando os bônus:
+
+Manual do Pequeno Cientista
++30 Curiosidades Científicas
+Curiosidades Incríveis dos Dinossauros
+Quadro de +40 Missões Científicas
+
+
+Adicionar:
+
+efeito glow;
+cards modernos;
+destaque visual;
+selo “GRÁTIS”.
+SECTION DEPOIMENTOS
+
+Criar depoimentos fictícios realistas de mães e professoras.
+
+Exemplo:
+“Meu filho largou o celular para fazer os experimentos.”
+
+Adicionar:
+
+estrelas;
+foto fake style avatar;
+design moderno.
+SECTION GARANTIA
+
+Criar garantia de 7 dias com selo visual.
+
+SECTION OFERTA
+
+Criar uma área MUITO forte visualmente.
+
+Adicionar:
+
+preço antigo riscado;
+preço promocional;
+destaque em verde;
+botão gigante;
+contador visual;
+acesso imediato.
+
+Preço:
+PLANO BÁSICO
+De R$97,00
+Por apenas R$9,90
+
+PLANO COMPLETO
+De R$197,00
+Por apenas R$27,00
+
+BOTÃO:
+“COMPRAR AGORA”
+
+SECTION FAQ
+
+Adicionar perguntas:
+
+Como recebo?
+É físico?
+Funciona no celular?
+Tem garantia?
+Crianças de qual idade?
+Precisa imprimir?
+FOOTER
+
+Adicionar:
+
+segurança;
+suporte;
+copyright;
+visual limpo.
+DESIGN
+
+A página deve parecer:
+
+produto premium;
+extremamente confiável;
+divertida;
+emocional;
+otimizada para conversão.
+
+USAR:
+
+TailwindCSS;
+animações suaves;
+glassmorphism leve;
+hover effects;
+gradientes modernos;
+cards arredondados;
+sombras suaves;
+botões chamativos.
+
+CRIAR:
+
+layout altamente profissional;
+visual semelhante a páginas virais de infoprodutos infantis;
+foco total em conversão.
+
+IMPORTANTE:
+A página deve ficar MUITO melhor visualmente do que a atual.
+Ela precisa parecer um produto viral e premium.
