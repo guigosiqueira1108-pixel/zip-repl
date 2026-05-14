@@ -551,18 +551,13 @@ export default function Home() {
       {/* CTA FINAL */}
       <section className="py-16 bg-gradient-to-br from-[#1E3A8A] to-[#7C3AED] text-white text-center">
         <div className="container mx-auto px-4 max-w-2xl">
-          <p className="text-blue-200 font-semibold mb-4 uppercase tracking-widest text-sm">Ainda com dúvidas? Dê o próximo passo!</p>
-          <h2 className="text-2xl md:text-3xl font-black mb-8 leading-tight">
-            Transforme o aprendizado do seu filho <span className="text-[#FCD34D]">hoje mesmo</span>
-          </h2>
           <Button
             onClick={scrollToPricing}
             size="lg"
-            className="bg-[#10B981] hover:bg-[#059669] text-white font-black text-lg px-10 py-7 rounded-2xl shadow-xl pulse-glow"
+            className="bg-[#10B981] hover:bg-[#059669] text-white font-black text-lg px-10 py-7 rounded-2xl shadow-xl pulse-glow border-0"
           >
             QUERO MINHAS DINÂMICAS PRONTAS
           </Button>
-          <p className="text-blue-300 text-sm mt-5">🔒 Pagamento 100% seguro · Acesso imediato · Garantia de 14 dias</p>
         </div>
       </section>
 
