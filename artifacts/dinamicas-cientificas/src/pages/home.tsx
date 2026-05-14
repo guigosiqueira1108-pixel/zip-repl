@@ -36,7 +36,7 @@ export default function Home() {
           <motion.div 
             animate={{ y: [0, 30, 0], x: [0, 20, 0] }} 
             transition={{ duration: 7, repeat: Infinity, ease: "easeInOut" }}
-            className="absolute top-40 right-20 text-purple-400 opacity-50"
+            className="absolute top-8 right-6 text-purple-400 opacity-30 hidden sm:block"
           >
             <Atom size={64} />
           </motion.div>
@@ -70,7 +70,7 @@ export default function Home() {
                 </div>
                 
                 <h1 className="text-4xl md:text-5xl lg:text-6xl font-black mb-6 leading-tight">
-                  <span className="text-transparent bg-clip-text bg-gradient-to-r from-yellow-300 to-yellow-500">
+                  <span className="text-yellow-400">
                     +100 Dinâmicas
                   </span><br />
                   que tornam o aprendizado 5x mais criativo para qualquer jovem
@@ -462,7 +462,7 @@ export default function Home() {
                   <span className="text-gray-500 line-through text-lg">De R$ 197,00</span>
                   <div className="flex items-baseline text-[#1E3A8A]">
                     <span className="text-2xl font-bold mr-1">R$</span>
-                    <span className="text-7xl font-black text-transparent bg-clip-text bg-gradient-to-r from-[#1E3A8A] to-[#4C1D95]">27,00</span>
+                    <span className="text-7xl font-black text-[#1E3A8A]">27,00</span>
                   </div>
                   <span className="text-sm text-green-600 font-bold block mt-1">Acesso vitalício, pagamento único.</span>
                 </div>
