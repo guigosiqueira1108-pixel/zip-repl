@@ -498,7 +498,7 @@ export default function Home() {
       </section>
 
       {/* 6. GARANTIA */}
-      <section className="py-16 bg-white border-y border-gray-100">
+      <section className="py-16 bg-white">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto bg-gradient-to-r from-blue-50 to-indigo-50 rounded-[40px] p-8 md:p-12 flex flex-col md:flex-row items-center gap-8 border border-blue-100">
             <div className="w-32 h-32 shrink-0 bg-white rounded-full flex items-center justify-center shadow-xl border-4 border-yellow-400 relative">
