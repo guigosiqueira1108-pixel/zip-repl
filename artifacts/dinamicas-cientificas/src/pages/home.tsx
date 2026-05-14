@@ -99,7 +99,7 @@ export default function Home() {
       </section>
 
       {/* 2. O QUE VOCÊ VAI RECEBER */}
-      <section className="py-20 bg-white">
+      <section className="py-20 bg-white mt-[-2px]">
         <div className="container mx-auto px-4">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-[#1E3A8A] mb-4">O que você vai <span className="text-[#FCD34D]">receber</span></h2>
