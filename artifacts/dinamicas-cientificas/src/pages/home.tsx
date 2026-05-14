@@ -245,13 +245,13 @@ export default function Home() {
               <div className="relative border-4 border-[#FCD34D] rounded-3xl overflow-hidden shadow-2xl bg-white flex flex-col h-full">
                 {/* Top badge */}
                 <div className="bg-[#FCD34D] text-[#1E3A8A] text-center py-3 font-black uppercase tracking-widest text-sm">
-                  MAIS VENDIDO • Melhor Oferta • Maior Valor
+                  MAIS VENDIDO
                 </div>
 
                 <div className="p-7 flex flex-col flex-1">
                   {/* Header + Price */}
                   <div className="mb-6">
-                    <h3 className="text-2xl font-black text-[#1E3A8A] mb-1">PLANO PREMIUM</h3>
+                    <h3 className="text-2xl font-black text-[#1E3A8A] mb-1">PLANO COMPLETO</h3>
                     <div className="flex items-baseline gap-1 mt-3">
                       <span className="text-gray-400 line-through text-base mr-2">R$ 197,00</span>
                       <span className="text-lg font-bold text-gray-800">R$</span>
