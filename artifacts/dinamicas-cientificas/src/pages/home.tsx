@@ -233,7 +233,7 @@ export default function Home() {
                   <SearchX size={14} className="shrink-0" /> Atualizações futuras
                 </li>
               </ul>
-              <Button size="sm" variant="outline" className="w-full font-bold border-white/30 text-white hover:bg-white/10 bg-transparent h-11" data-testid="button-buy-basic">
+              <Button size="lg" className="w-full font-black bg-[#10B981] hover:bg-[#059669] text-white h-14 rounded-2xl shadow-xl pulse-glow" data-testid="button-buy-basic">
                 COMEÇAR AGORA
               </Button>
             </div>
