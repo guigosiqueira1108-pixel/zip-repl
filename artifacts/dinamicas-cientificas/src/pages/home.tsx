@@ -243,7 +243,6 @@ export default function Home() {
                       <span className="text-lg font-bold text-gray-800">R$</span>
                       <span className="text-6xl font-black text-[#1E3A8A] leading-none">27,00</span>
                     </div>
-                    <span className="text-green-600 font-bold text-sm block mt-1">Pagamento único • Acesso vitalício</span>
                   </div>
 
                   {/* Main product block */}
