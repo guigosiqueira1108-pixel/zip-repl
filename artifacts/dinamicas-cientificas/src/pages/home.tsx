@@ -20,11 +20,28 @@ export default function Home() {
     document.getElementById("pricing")?.scrollIntoView({ behavior: "smooth" });
   };
 
+  const today = new Date().toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit", year: "numeric" });
+
   return (
     <div className="flex flex-col min-h-screen bg-white">
 
+      {/* BARRA PROMOCIONAL FIXA */}
+      <div className="fixed top-0 left-0 right-0 z-50 bg-[#CC0000] shadow-[0_2px_20px_rgba(204,0,0,0.6)]">
+        <motion.div
+          animate={{ opacity: [1, 0.75, 1] }}
+          transition={{ duration: 1.8, repeat: Infinity, ease: "easeInOut" }}
+          className="flex items-center justify-center gap-2 px-4 py-2.5"
+        >
+          <span className="text-base">⚠️</span>
+          <p className="text-white font-black uppercase tracking-widest text-xs md:text-sm text-center leading-tight drop-shadow-sm">
+            Oferta válida apenas hoje&nbsp;—&nbsp;{today}
+          </p>
+          <span className="text-base">⚠️</span>
+        </motion.div>
+      </div>
+
       {/* 1. HERO */}
-      <section className="relative w-full overflow-hidden bg-gradient-to-b from-[#1E3A8A] via-[#2E1065] to-[#4C1D95] text-white pt-20 pb-32">
+      <section className="relative w-full overflow-hidden bg-gradient-to-b from-[#1E3A8A] via-[#2E1065] to-[#4C1D95] text-white pt-28 pb-32">
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-3xl mx-auto text-center">
             <motion.div
