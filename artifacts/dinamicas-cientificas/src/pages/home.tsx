@@ -18,6 +18,7 @@ import UpgradePopup from "@/components/UpgradePopup";
 
 const CHECKOUT_BASIC = "#";
 const CHECKOUT_COMPLETE = "#";
+const VSL_URL = ""; // Cole aqui o link embed do seu vídeo (ex: https://www.youtube.com/embed/SEU_ID)
 
 export default function Home() {
   const [upgradePopupOpen, setUpgradePopupOpen] = useState(false);
@@ -78,6 +79,30 @@ export default function Home() {
               <p className="text-xl text-blue-100 mb-10 max-w-2xl mx-auto font-medium">
                 Atividades educativas, experiências divertidas e desafios científicos usando materiais simples que você já tem em casa.
               </p>
+
+              {/* VSL */}
+              <div className="w-full max-w-2xl mx-auto mb-10 rounded-2xl overflow-hidden shadow-2xl border-4 border-white/20">
+                <div className="relative w-full" style={{ paddingBottom: "56.25%" }}>
+                  {VSL_URL ? (
+                    <iframe
+                      src={VSL_URL}
+                      className="absolute inset-0 w-full h-full"
+                      allow="autoplay; fullscreen; picture-in-picture"
+                      allowFullScreen
+                      title="VSL"
+                    />
+                  ) : (
+                    <div className="absolute inset-0 flex flex-col items-center justify-center bg-black/40 backdrop-blur-sm">
+                      <div className="w-16 h-16 rounded-full bg-white/20 border-2 border-white/40 flex items-center justify-center mb-3">
+                        <svg className="w-7 h-7 text-white ml-1" fill="currentColor" viewBox="0 0 24 24">
+                          <path d="M8 5v14l11-7z" />
+                        </svg>
+                      </div>
+                      <p className="text-white/70 text-sm font-medium">Cole o link do seu vídeo em <code className="bg-white/10 px-1 rounded">VSL_URL</code></p>
+                    </div>
+                  )}
+                </div>
+              </div>
 
               <Button
                 onClick={scrollToPricing}
