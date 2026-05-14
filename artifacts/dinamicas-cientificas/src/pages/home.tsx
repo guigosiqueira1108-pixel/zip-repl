@@ -85,7 +85,7 @@ export default function Home() {
                 className="bg-[#10B981] hover:bg-[#059669] text-white text-xl font-bold py-8 px-12 rounded-2xl shadow-xl pulse-glow border-2 border-green-300/50"
                 data-testid="button-hero-cta"
               >
-                QUERO ACESSO IMEDIATO
+                QUERO MINHAS DINÂMICAS PRONTAS
               </Button>
             </motion.div>
           </div>
