@@ -202,10 +202,10 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="flex flex-col lg:flex-row justify-center gap-6 max-w-5xl mx-auto items-start">
+          <div className="flex flex-col lg:flex-row justify-center gap-6 max-w-5xl mx-auto items-stretch">
 
             {/* PLANO BÁSICO */}
-            <div className="w-full lg:w-72 bg-white/10 backdrop-blur border-2 border-white/20 rounded-2xl p-6 flex flex-col lg:mt-12" data-testid="card-plan-basic">
+            <div className="flex-1 bg-white/10 backdrop-blur border-2 border-white/20 rounded-2xl p-6 flex flex-col" data-testid="card-plan-basic">
               <div className="mb-4">
                 <span className="text-xs font-bold uppercase tracking-widest text-blue-200">Versão Essencial</span>
                 <h3 className="text-xl font-bold text-white mt-1">PLANO BÁSICO</h3>
