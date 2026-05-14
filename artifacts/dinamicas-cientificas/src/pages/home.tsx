@@ -190,15 +190,15 @@ export default function Home() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: i * 0.1 }}
-                className="bg-red-600 border-2 border-red-700 rounded-2xl p-7 shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all"
+                className="bg-red-50 border border-red-200 rounded-2xl p-7 shadow-sm hover:shadow-md hover:-translate-y-1 transition-all"
               >
                 <div className="flex items-center gap-3 mb-4">
-                  <div className="w-10 h-10 rounded-full bg-red-800/40 flex items-center justify-center text-xl shrink-0">
+                  <div className="w-9 h-9 rounded-full bg-red-100 border border-red-200 flex items-center justify-center text-base shrink-0">
                     ❌
                   </div>
-                  <h3 className="font-black text-white text-lg leading-tight">{card.title}</h3>
+                  <h3 className="font-black text-red-800 text-lg leading-tight">{card.title}</h3>
                 </div>
-                <p className="text-red-100 text-sm leading-relaxed font-medium">"{card.text}"</p>
+                <p className="text-red-700 text-sm leading-relaxed font-medium">"{card.text}"</p>
               </motion.div>
             ))}
           </div>
@@ -220,17 +220,17 @@ export default function Home() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.45 }}
-              className="bg-emerald-600 border-2 border-emerald-700 rounded-2xl p-8 md:p-10 shadow-lg shadow-emerald-200"
+              className="bg-emerald-50 border border-emerald-200 rounded-2xl p-8 md:p-10 shadow-sm"
             >
               <div className="flex flex-col md:flex-row gap-8 items-start">
                 <div className="flex-1">
                   <div className="flex items-center gap-3 mb-4">
-                    <div className="w-10 h-10 rounded-full bg-emerald-800/40 flex items-center justify-center text-xl shrink-0">
+                    <div className="w-9 h-9 rounded-full bg-emerald-100 border border-emerald-200 flex items-center justify-center text-base shrink-0">
                       ✅
                     </div>
-                    <h3 className="font-black text-white text-2xl leading-tight">A Solução Divertida Para Aprender Brincando</h3>
+                    <h3 className="font-black text-emerald-900 text-2xl leading-tight">A Solução Divertida Para Aprender Brincando</h3>
                   </div>
-                  <p className="text-emerald-100 leading-relaxed mb-6 font-medium">"Com as Dinâmicas Científicas, as crianças se divertem enquanto aprendem de forma criativa, prática e educativa."</p>
+                  <p className="text-emerald-800 leading-relaxed mb-6 font-medium">"Com as Dinâmicas Científicas, as crianças se divertem enquanto aprendem de forma criativa, prática e educativa."</p>
                   <div className="grid grid-cols-2 gap-3">
                     {[
                       "Experiências divertidas",
@@ -238,8 +238,8 @@ export default function Home() {
                       "Atividades longe das telas",
                       "Criatividade e curiosidade",
                     ].map((item, i) => (
-                      <div key={i} className="flex items-center gap-2 text-white text-sm font-bold">
-                        <div className="w-5 h-5 rounded-full bg-white/30 flex items-center justify-center shrink-0">
+                      <div key={i} className="flex items-center gap-2 text-emerald-900 text-sm font-bold">
+                        <div className="w-5 h-5 rounded-full bg-emerald-500 flex items-center justify-center shrink-0">
                           <Check size={12} className="text-white" strokeWidth={3.5} />
                         </div>
                         {item}
@@ -247,9 +247,9 @@ export default function Home() {
                     ))}
                   </div>
                 </div>
-                <div className="hidden md:flex flex-col items-center justify-center bg-emerald-800/30 rounded-2xl p-8 text-center min-w-[180px] border border-emerald-500/40">
+                <div className="hidden md:flex flex-col items-center justify-center bg-emerald-100 rounded-2xl p-8 text-center min-w-[180px] border border-emerald-200">
                   <span className="text-6xl mb-3">🎉</span>
-                  <p className="text-white font-black text-lg leading-tight">Crianças aprendem<br/>brincando!</p>
+                  <p className="text-emerald-900 font-black text-lg leading-tight">Crianças aprendem<br/>brincando!</p>
                 </div>
               </div>
             </motion.div>
