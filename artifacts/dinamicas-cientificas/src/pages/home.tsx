@@ -154,9 +154,6 @@ export default function Home() {
         <div className="container mx-auto px-4">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-[#1E3A8A] mb-4">O que dizem sobre as <span className="font-black text-[#FCD34D]">Dinâmicas</span></h2>
-            <div className="flex justify-center gap-1 text-yellow-400 mb-2">
-              {[1,2,3,4,5].map(i => <Star key={i} size={22} fill="currentColor" />)}
-            </div>
           </div>
 
           <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
