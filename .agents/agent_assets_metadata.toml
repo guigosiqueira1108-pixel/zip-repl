@@ -48,3 +48,21 @@ id = "qbxYKYWxscMqM6dBn3901"
 uri = "file://artifacts/dinamicas-cientificas/public/images/bonus-missoes.png"
 type = "image"
 title = "missoes cientificas no black bar"
+
+[[generated]]
+id = "-lu_TXiCy-F3s4TDT9YHd"
+uri = "file://artifacts/dinamicas-cientificas/public/images/testimonial-fernanda.png"
+type = "image"
+title = "testimonial mom fernanda"
+
+[[generated]]
+id = "W7LfOfmN5Oj5STM-rwnxk"
+uri = "file://artifacts/dinamicas-cientificas/public/images/testimonial-carla.png"
+type = "image"
+title = "testimonial teacher carla"
+
+[[generated]]
+id = "Yc7RJVSbzLKWZPvz592ms"
+uri = "file://artifacts/dinamicas-cientificas/public/images/testimonial-juliana.png"
+type = "image"
+title = "testimonial mom juliana"

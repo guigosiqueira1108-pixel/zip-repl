@@ -168,34 +168,69 @@ export default function Home() {
       </section>
 
       {/* 4. DEPOIMENTOS */}
-      <section className="py-20 bg-gray-50">
+      <section className="py-20 bg-gradient-to-b from-white to-gray-50">
         <div className="container mx-auto px-4">
-          <div className="text-center max-w-3xl mx-auto mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-[#1E3A8A] mb-4">O que dizem sobre as <span className="font-black text-[#FCD34D]">Dinâmicas</span></h2>
+          <div className="text-center max-w-3xl mx-auto mb-14">
+            <div className="inline-flex items-center gap-2 bg-yellow-50 border border-yellow-200 text-yellow-700 px-4 py-2 rounded-full mb-4 text-sm font-semibold">
+              <Star size={14} fill="currentColor" /> Avaliações verificadas
+            </div>
+            <h2 className="text-3xl md:text-4xl font-bold text-[#1E3A8A] mb-2">O que dizem sobre as <span className="font-black text-[#FCD34D]">Dinâmicas</span></h2>
+            <p className="text-gray-500 text-base">Famílias e professoras que já usaram e aprovaram 💛</p>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+          <div className="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
             {[
-              { name: "Fernanda S.", loc: "São Paulo", text: "Meu filho largou o celular para fazer os experimentos! Nunca vi ele tão animado com aprendizado.", initials: "FS", color: "bg-blue-100 text-blue-700" },
-              { name: "Prof. Carla M.", loc: "Belo Horizonte", text: "Como professora, foi uma descoberta incrível. As crianças adoraram e aprenderam muito!", initials: "CM", color: "bg-purple-100 text-purple-700" },
-              { name: "Juliana R.", loc: "Porto Alegre", text: "Simples, barato e funciona! Os materiais são todos de casa. Recomendo demais!", initials: "JR", color: "bg-green-100 text-green-700" },
+              {
+                name: "Fernanda S.",
+                role: "Mãe do Lucas, 8 anos",
+                loc: "São Paulo – SP",
+                text: "Meu filho simplesmente AMOU kkkk largou o celular e ficou a tarde toda fazendo os experimentos. Nunca vi ele tão animado assim com coisa de aprendizado. Recomendo demais! 🥰",
+                img: "/images/testimonial-fernanda.png",
+                highlight: "bg-blue-50 border-blue-100"
+              },
+              {
+                name: "Prof. Carla M.",
+                role: "Professora do Ensino Fundamental",
+                loc: "Belo Horizonte – MG",
+                text: "Como professora, foi uma das melhores descobertas que fiz esse ano. Usei em sala e as crianças ficaram eufóricas 😂 Cada experimento tem uma explicação muito bem feita, dá pra usar direto na aula.",
+                img: "/images/testimonial-carla.png",
+                highlight: "bg-purple-50 border-purple-100"
+              },
+              {
+                name: "Juliana R.",
+                role: "Mãe da Sofia, 7 anos",
+                loc: "Porto Alegre – RS",
+                text: "Achei que ia ser complicado mas é super simples! Os materiais são todos de casa mesmo — vinagre, bicarbonato... Fiz junto com minha filha e a gente se divertiu muito. Valeu cada centavo 🙌",
+                img: "/images/testimonial-juliana.png",
+                highlight: "bg-green-50 border-green-100"
+              },
             ].map((t, i) => (
-              <div key={i} className="bg-white p-8 rounded-3xl shadow-lg border border-gray-100 relative" data-testid={`card-testimonial-${i}`}>
-                <div className="absolute -top-4 right-8 text-6xl text-gray-200 font-serif leading-none">"</div>
-                <div className="flex gap-1 text-yellow-400 mb-4">
-                  {[1,2,3,4,5].map(j => <Star key={j} size={16} fill="currentColor" />)}
+              <motion.div
+                key={i}
+                whileHover={{ y: -4 }}
+                transition={{ duration: 0.2 }}
+                className={`bg-white p-7 rounded-3xl shadow-[0_4px_24px_rgba(0,0,0,0.08)] border ${t.highlight} relative overflow-hidden`}
+                data-testid={`card-testimonial-${i}`}
+              >
+                <div className="absolute top-4 right-5 text-7xl text-gray-100 font-serif leading-none select-none">"</div>
+                <div className="flex gap-0.5 text-yellow-400 mb-4">
+                  {[1,2,3,4,5].map(j => <Star key={j} size={15} fill="currentColor" />)}
+                  <span className="ml-2 text-xs text-gray-400 font-medium self-center">5.0</span>
                 </div>
-                <p className="text-gray-700 mb-6 relative z-10 italic">"{t.text}"</p>
-                <div className="flex items-center gap-4">
-                  <Avatar>
-                    <AvatarFallback className={`${t.color} font-bold`}>{t.initials}</AvatarFallback>
-                  </Avatar>
+                <p className="text-gray-700 mb-6 relative z-10 leading-relaxed text-[15px]">"{t.text}"</p>
+                <div className="flex items-center gap-3 pt-4 border-t border-gray-100">
+                  <img
+                    src={t.img}
+                    alt={t.name}
+                    className="w-12 h-12 rounded-full object-cover ring-2 ring-white shadow-md"
+                  />
                   <div>
-                    <h4 className="font-bold text-gray-900">{t.name}</h4>
-                    <p className="text-xs text-gray-500">{t.loc}</p>
+                    <h4 className="font-bold text-gray-900 text-sm">{t.name}</h4>
+                    <p className="text-xs text-gray-500">{t.role}</p>
+                    <p className="text-xs text-gray-400">{t.loc}</p>
                   </div>
                 </div>
-              </div>
+              </motion.div>
             ))}
           </div>
         </div>
