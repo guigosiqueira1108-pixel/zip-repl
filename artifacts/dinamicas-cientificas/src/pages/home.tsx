@@ -129,8 +129,8 @@ export default function Home() {
                       onClick={togglePlay}
                       className="absolute inset-0 flex flex-col items-center justify-center z-10 bg-black/60 gap-4"
                     >
-                      <div className="w-20 h-20 rounded-full bg-[#1a8a99] flex items-center justify-center shadow-2xl hover:bg-[#1fa3b5] hover:scale-105 transition-all duration-200">
-                        <svg className="w-9 h-9 text-white ml-1.5" fill="currentColor" viewBox="0 0 24 24">
+                      <div className="w-20 h-20 rounded-full bg-[#FCD34D] flex items-center justify-center shadow-2xl hover:bg-yellow-300 hover:scale-105 transition-all duration-200">
+                        <svg className="w-9 h-9 text-[#1E3A8A] ml-1.5" fill="currentColor" viewBox="0 0 24 24">
                           <path d="M8 5v14l11-7z" />
                         </svg>
                       </div>
