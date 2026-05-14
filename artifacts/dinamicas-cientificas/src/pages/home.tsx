@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import { motion } from "framer-motion";
 import {
   Star, FlaskConical, ShieldCheck,
@@ -14,10 +14,30 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { Avatar, AvatarFallback } from "@/components/ui/avatar";
+import UpgradePopup from "@/components/UpgradePopup";
+
+const CHECKOUT_BASIC = "#";
+const CHECKOUT_COMPLETE = "#";
 
 export default function Home() {
+  const [upgradePopupOpen, setUpgradePopupOpen] = useState(false);
+
   const scrollToPricing = () => {
     document.getElementById("pricing")?.scrollIntoView({ behavior: "smooth" });
+  };
+
+  const handleBasicClick = () => {
+    setUpgradePopupOpen(true);
+  };
+
+  const handleUpgrade = () => {
+    setUpgradePopupOpen(false);
+    window.open(CHECKOUT_COMPLETE, "_blank");
+  };
+
+  const handleContinueBasic = () => {
+    setUpgradePopupOpen(false);
+    window.open(CHECKOUT_BASIC, "_blank");
   };
 
   const today = new Date().toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit", year: "numeric" });
@@ -368,7 +388,7 @@ export default function Home() {
                   <SearchX size={14} className="shrink-0" /> Atualizações futuras
                 </li>
               </ul>
-              <Button size="lg" className="w-full font-black bg-[#10B981] hover:bg-[#059669] text-white h-14 rounded-2xl shadow-xl pulse-glow" data-testid="button-buy-basic">
+              <Button size="lg" onClick={handleBasicClick} className="w-full font-black bg-[#10B981] hover:bg-[#059669] text-white h-14 rounded-2xl shadow-xl pulse-glow" data-testid="button-buy-basic">
                 COMEÇAR AGORA
               </Button>
             </div>
@@ -545,6 +565,13 @@ export default function Home() {
           </div>
         </div>
       </footer>
+
+      <UpgradePopup
+        open={upgradePopupOpen}
+        onUpgrade={handleUpgrade}
+        onContinueBasic={handleContinueBasic}
+        onClose={() => setUpgradePopupOpen(false)}
+      />
     </div>
   );
 }

@@ -1,0 +1,133 @@
+Crie um POP-UP de upgrade que apareça SOMENTE quando a pessoa clicar no plano básico de R$9,90.
+
+O objetivo do pop-up é:
+
+* aumentar o ticket;
+* incentivar upgrade para o plano completo;
+* mostrar mais valor no plano premium.
+
+NÃO mostrar esse pop-up no plano premium.
+
+========================
+QUANDO O POP-UP DEVE APARECER
+=============================
+
+O pop-up deve abrir:
+
+* apenas ao clicar no botão do plano básico de R$9,90;
+* antes de enviar para o checkout;
+* como uma oferta especial de upgrade.
+
+========================
+ESTILO VISUAL
+=============
+
+Usar a mesma identidade visual da página:
+
+* azul vibrante;
+* amarelo;
+* verde;
+* roxo;
+* branco.
+
+Quero:
+
+* visual premium;
+* moderno;
+* clean;
+* altamente profissional;
+* animações suaves;
+* glow leve;
+* fundo blur escurecido.
+
+========================
+ESTRUTURA
+=========
+
+BADGE:
+🔥 OFERTA ÚNICA
+
+TÍTULO:
+“Espere! Você ainda não desbloqueou o pacote completo 🚀”
+
+SUBTÍTULO:
+“Leve todos os bônus + acesso completo por um valor especial.”
+
+========================
+PREÇO
+=====
+
+Texto:
+“Upgrade para o Plano Completo por apenas”
+
+PREÇO:
+R$17,00
+
+Adicionar:
+
+* preço antigo riscado;
+* destaque forte;
+* fonte grande;
+* aparência premium.
+
+========================
+O QUE A PESSOA RECEBE
+=====================
+
+✅ +100 Dinâmicas Científicas
+✅ Acesso Vitalício
+✅ Atualizações Futuras
+
+========================
+🎁 BÔNUS EXCLUSIVOS
+===================
+
+🎁 Manual do Pequeno Cientista
+🎁 +30 Curiosidades Científicas
+🎁 Curiosidades Incríveis dos Dinossauros
+🎁 Quadro de +40 Missões Científicas
+
+========================
+URGÊNCIA
+========
+
+Adicionar:
+⚠️ Essa oferta desaparece ao fechar esta página
+
+========================
+BOTÃO PRINCIPAL
+===============
+
+Texto:
+“SIM! QUERO O PLANO COMPLETO 🚀”
+
+Visual:
+
+* botão verde vibrante;
+* grande;
+* glow leve;
+* extremamente chamativo.
+
+========================
+BOTÃO SECUNDÁRIO
+================
+
+Texto:
+“Não, quero continuar com o plano básico”
+
+Visual:
+
+* discreto;
+* cinza;
+* pouco destaque.
+
+========================
+IMPORTANTE
+==========
+
+O pop-up deve:
+
+* parecer irresistível;
+* aumentar percepção de valor;
+* deixar o plano premium MUITO mais vantajoso;
+* parecer uma oportunidade limitada.
