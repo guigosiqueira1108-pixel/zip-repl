@@ -29,22 +29,22 @@ title = "generated_image"
 id = "FwXCj8sQF1WDPmulhwgPb"
 uri = "file://artifacts/dinamicas-cientificas/public/images/bonus-manual-cientista.png"
 type = "image"
-title = "manual cientista bonus poster"
+title = "manual cientista bonus poster no badge"
 
 [[generated]]
 id = "87-a9MHGdUp2KQ_PiAt2O"
 uri = "file://artifacts/dinamicas-cientificas/public/images/bonus-curiosidades.png"
 type = "image"
-title = "curiosidades cientificas bonus poster"
+title = "curiosidades cientificas bonus poster no badge"
 
 [[generated]]
 id = "hW2lZIUPFR8ZeCUaYdulD"
 uri = "file://artifacts/dinamicas-cientificas/public/images/bonus-dinossauros.png"
 type = "image"
-title = "generated_image"
+title = "dinossauros bonus poster no badge"
 
 [[generated]]
 id = "qbxYKYWxscMqM6dBn3901"
 uri = "file://artifacts/dinamicas-cientificas/public/images/bonus-missoes.png"
 type = "image"
-title = "missoes cientificas bonus poster"
+title = "missoes cientificas bonus poster no badge"
