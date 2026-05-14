@@ -310,10 +310,8 @@ export default function Home() {
                   {/* Feature badges — matches reference icon list */}
                   <div className="space-y-2 mb-6">
                     {[
-                      { icon: CircleCheck, label: "Para crianças de 4 a 12 anos", color: "text-[#10B981]" },
                       { icon: FlaskConical, label: "Ciência na prática com materiais de casa", color: "text-blue-500" },
                       { icon: Download, label: "Entrega Imediata por e-mail", color: "text-purple-500" },
-                      { icon: FileText, label: "Materiais 100% Digitais e Baixáveis", color: "text-orange-500" },
                       { icon: ShieldCheck, label: "Garantia de 7 dias", color: "text-[#1E3A8A]" },
                     ].map((feat, i) => (
                       <div key={i} className="flex items-center gap-3">
