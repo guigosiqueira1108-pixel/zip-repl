@@ -107,21 +107,6 @@ export default function Home() {
               </motion.div>
             </div>
             
-            <div className="flex-1 w-full max-w-lg">
-              <motion.div
-                initial={{ opacity: 0, scale: 0.8 }}
-                animate={{ opacity: 1, scale: 1 }}
-                transition={{ duration: 0.7, delay: 0.2 }}
-                className="relative"
-              >
-                <div className="absolute inset-0 bg-blue-500 rounded-full blur-3xl opacity-30 mix-blend-screen"></div>
-                <img 
-                  src="/images/product-mockup.png" 
-                  alt="100 Dinâmicas Científicas Digital Book" 
-                  className="relative z-10 w-full drop-shadow-2xl hover:scale-105 transition-transform duration-500"
-                />
-              </motion.div>
-            </div>
           </div>
         </div>
         
