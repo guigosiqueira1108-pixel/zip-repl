@@ -443,11 +443,6 @@ export default function Home() {
             <Lock size={18} className="text-green-400" />
             <span className="font-medium">Seus dados estão seguros e protegidos</span>
           </div>
-          <div className="flex justify-center gap-4 mb-8">
-            <div className="bg-white/10 px-4 py-2 rounded flex items-center gap-2 text-sm">PIX</div>
-            <div className="bg-white/10 px-4 py-2 rounded flex items-center gap-2 text-sm">Cartão de Crédito</div>
-            <div className="bg-white/10 px-4 py-2 rounded flex items-center gap-2 text-sm">Boleto</div>
-          </div>
           <div className="space-y-2 text-sm">
             <p>© 2026 Dinâmicas Científicas. Todos os direitos reservados.</p>
             <div className="flex flex-wrap justify-center gap-4 mt-4">
