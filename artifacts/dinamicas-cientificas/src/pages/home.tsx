@@ -541,23 +541,20 @@ export default function Home() {
             <div className="relative">
               <div className="absolute inset-0 rounded-full bg-[#1E3A8A]/20 blur-2xl scale-110 pointer-events-none"></div>
               <div className="relative w-44 h-44 rounded-full border-4 border-[#1E3A8A] p-1 shadow-2xl bg-white">
-                <div className="w-full h-full rounded-full border-2 border-[#FCD34D] overflow-hidden bg-blue-50 flex items-center justify-center">
-                  <svg viewBox="0 0 100 100" className="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <rect width="100" height="100" fill="#EFF6FF"/>
-                    <circle cx="50" cy="38" r="18" fill="#BFDBFE"/>
-                    <ellipse cx="50" cy="80" rx="28" ry="22" fill="#BFDBFE"/>
-                    <circle cx="50" cy="38" r="15" fill="#93C5FD"/>
-                    <ellipse cx="50" cy="78" rx="24" ry="20" fill="#93C5FD"/>
-                    <circle cx="50" cy="37" r="12" fill="#DBEAFE"/>
-                    <path d="M44 40 Q50 47 56 40" stroke="#1E3A8A" strokeWidth="1.5" strokeLinecap="round" fill="none"/>
-                    <circle cx="45" cy="36" r="1.5" fill="#1E3A8A"/>
-                    <circle cx="55" cy="36" r="1.5" fill="#1E3A8A"/>
-                    <path d="M44 32 Q50 29 56 32" stroke="#1E3A8A" strokeWidth="1" strokeLinecap="round" fill="none"/>
-                    <circle cx="50" cy="50" r="3" fill="#FCD34D"/>
-                    <path d="M46 49 L50 53 L54 49" stroke="#FCD34D" strokeWidth="1.5" fill="none" strokeLinecap="round"/>
-                  </svg>
+                <div className="w-full h-full rounded-full border-2 border-[#FCD34D] overflow-hidden">
+                  <img
+                    src="/images/expert-ana-luiza.png"
+                    alt="Prof. Ana Luiza"
+                    className="w-full h-full object-cover"
+                  />
                 </div>
               </div>
+            </div>
+
+            {/* Nome */}
+            <div className="text-center -mt-2">
+              <h3 className="text-2xl font-black text-[#1E3A8A]">Prof. Ana Luiza</h3>
+              <p className="text-sm text-gray-500 font-medium mt-1">Especialista em Educação Infantil</p>
             </div>
 
             {/* Descrição */}
