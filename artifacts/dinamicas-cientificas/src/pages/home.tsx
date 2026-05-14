@@ -172,7 +172,7 @@ export default function Home() {
         <div className="container mx-auto px-4">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <h2 className="text-3xl md:text-4xl font-black text-[#1E3A8A] leading-tight">
-              Seu Filho Também <span className="text-red-600">Está Assim?</span>
+              Seu Filho Também <span className="text-[#FCD34D]">Está Assim?</span>
             </h2>
             <p className="text-gray-600 mt-3 text-base font-medium">Se você se identificou com alguma situação abaixo, temos a solução perfeita.</p>
           </div>
