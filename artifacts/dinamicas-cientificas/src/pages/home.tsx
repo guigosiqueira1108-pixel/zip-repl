@@ -18,6 +18,7 @@ import UpgradePopup from "@/components/UpgradePopup";
 
 const CHECKOUT_BASIC = "https://ggcheckout.app/checkout/v4/LqM7nXKdcfj9D2Mavwy8";
 const CHECKOUT_COMPLETE = "https://ggcheckout.app/checkout/v4/eDLzhDYT0C256BFr6fDZ";
+const CHECKOUT_POPUP_UPGRADE = "https://ggcheckout.app/checkout/v4/eNetsudvxu1qLXDGQRPA";
 const VSL_URL = "/images/vsl.mp4";
 
 export default function Home() {
@@ -65,7 +66,7 @@ export default function Home() {
 
   const handleUpgrade = () => {
     setUpgradePopupOpen(false);
-    window.open(CHECKOUT_COMPLETE, "_blank");
+    window.open(CHECKOUT_POPUP_UPGRADE, "_blank");
   };
 
   const handleContinueBasic = () => {
