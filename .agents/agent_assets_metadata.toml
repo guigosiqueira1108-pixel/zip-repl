@@ -29,13 +29,13 @@ title = "generated_image"
 id = "FwXCj8sQF1WDPmulhwgPb"
 uri = "file://artifacts/dinamicas-cientificas/public/images/bonus-manual-cientista.png"
 type = "image"
-title = "generated_image"
+title = "manual cientista bonus poster"
 
 [[generated]]
 id = "87-a9MHGdUp2KQ_PiAt2O"
 uri = "file://artifacts/dinamicas-cientificas/public/images/bonus-curiosidades.png"
 type = "image"
-title = "generated_image"
+title = "curiosidades cientificas bonus poster"
 
 [[generated]]
 id = "hW2lZIUPFR8ZeCUaYdulD"
@@ -47,4 +47,4 @@ title = "generated_image"
 id = "qbxYKYWxscMqM6dBn3901"
 uri = "file://artifacts/dinamicas-cientificas/public/images/bonus-missoes.png"
 type = "image"
-title = "generated_image"
+title = "missoes cientificas bonus poster"
