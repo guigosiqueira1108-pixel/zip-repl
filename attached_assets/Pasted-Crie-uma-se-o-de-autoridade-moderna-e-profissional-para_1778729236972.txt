@@ -1,0 +1,112 @@
+Crie uma seção de autoridade moderna e profissional para minha página de vendas, logo abaixo da seção de depoimentos.
+
+A seção deve combinar com a identidade visual da oferta:
+“+100 Dinâmicas Científicas para Crianças”
+
+Quero um estilo:
+
+* moderno;
+* clean;
+* educativo;
+* premium;
+* infantil elegante;
+* altamente profissional.
+
+========================
+TÍTULO
+======
+
+Título em destaque:
+
+“Conheça a Criadora das Dinâmicas Científicas”
+
+Destacar:
+“Dinâmicas Científicas” em azul vibrante.
+
+========================
+FOTO DA EXPERT
+==============
+
+No centro da seção, adicionar:
+
+* foto profissional feminina;
+* aparência simpática;
+* professora/cientista/pedagoga;
+* visual acolhedor;
+* sorriso natural.
+
+A foto deve ficar:
+
+* dentro de um círculo;
+* com borda dupla azul moderna;
+* glow suave;
+* aparência premium.
+
+========================
+DESCRIÇÃO
+=========
+
+Adicionar uma descrição humanizada e persuasiva.
+
+Texto exemplo:
+
+“Especialista em atividades educativas infantis e apaixonada por transformar aprendizado em diversão. Há anos desenvolvendo métodos simples, criativos e educativos para ajudar crianças a aprenderem brincando de forma leve e divertida.”
+
+Continuar:
+
+“Suas dinâmicas já ajudaram milhares de pais e professoras a criarem momentos educativos inesquecíveis dentro e fora da sala de aula.”
+
+========================
+CARDS DE AUTORIDADE
+===================
+
+Criar 2 cards horizontais arredondados.
+
+CARD 1
+🧪 +8 anos criando atividades educativas
+
+CARD 2
+👩‍🏫 Milhares de crianças impactadas
+
+Os cards devem ter:
+
+* borda azul clara;
+* fundo branco;
+* sombra suave;
+* visual premium;
+* ícones modernos.
+
+========================
+VISUAL
+======
+
+Usar:
+
+* fundo branco ou cinza muito claro;
+* tipografia moderna;
+* aparência premium;
+* muito espaçamento;
+* design clean;
+* responsividade mobile.
+
+PALETA:
+
+* azul vibrante;
+* amarelo suave;
+* branco;
+* detalhes coloridos.
+
+========================
+IMPORTANTE
+==========
+
+A seção deve transmitir:
+
+* autoridade;
+* confiança;
+* carinho;
+* profissionalismo;
+* conexão emocional.
+
+Quero aparência de:
+“especialista confiável em educação infantil”.

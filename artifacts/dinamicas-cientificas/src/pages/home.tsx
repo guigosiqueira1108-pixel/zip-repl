@@ -523,6 +523,72 @@ export default function Home() {
         </div>
       </section>
 
+      {/* AUTORIDADE */}
+      <section className="py-20 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold text-[#1E3A8A]">
+              Conheça a Criadora das{" "}
+              <span className="text-[#1E3A8A] font-black underline decoration-[#FCD34D] decoration-4 underline-offset-4">
+                Dinâmicas Científicas
+              </span>
+            </h2>
+            <div className="w-24 h-1.5 bg-[#FCD34D] mx-auto rounded-full mt-5"></div>
+          </div>
+
+          <div className="max-w-3xl mx-auto flex flex-col items-center gap-8">
+            {/* Foto */}
+            <div className="relative">
+              <div className="absolute inset-0 rounded-full bg-[#1E3A8A]/20 blur-2xl scale-110 pointer-events-none"></div>
+              <div className="relative w-44 h-44 rounded-full border-4 border-[#1E3A8A] p-1 shadow-2xl bg-white">
+                <div className="w-full h-full rounded-full border-2 border-[#FCD34D] overflow-hidden bg-blue-50 flex items-center justify-center">
+                  <svg viewBox="0 0 100 100" className="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="100" height="100" fill="#EFF6FF"/>
+                    <circle cx="50" cy="38" r="18" fill="#BFDBFE"/>
+                    <ellipse cx="50" cy="80" rx="28" ry="22" fill="#BFDBFE"/>
+                    <circle cx="50" cy="38" r="15" fill="#93C5FD"/>
+                    <ellipse cx="50" cy="78" rx="24" ry="20" fill="#93C5FD"/>
+                    <circle cx="50" cy="37" r="12" fill="#DBEAFE"/>
+                    <path d="M44 40 Q50 47 56 40" stroke="#1E3A8A" strokeWidth="1.5" strokeLinecap="round" fill="none"/>
+                    <circle cx="45" cy="36" r="1.5" fill="#1E3A8A"/>
+                    <circle cx="55" cy="36" r="1.5" fill="#1E3A8A"/>
+                    <path d="M44 32 Q50 29 56 32" stroke="#1E3A8A" strokeWidth="1" strokeLinecap="round" fill="none"/>
+                    <circle cx="50" cy="50" r="3" fill="#FCD34D"/>
+                    <path d="M46 49 L50 53 L54 49" stroke="#FCD34D" strokeWidth="1.5" fill="none" strokeLinecap="round"/>
+                  </svg>
+                </div>
+              </div>
+            </div>
+
+            {/* Descrição */}
+            <div className="text-center max-w-xl">
+              <p className="text-gray-700 text-lg leading-relaxed mb-4">
+                Especialista em atividades educativas infantis e apaixonada por transformar aprendizado em diversão. Há anos desenvolvendo métodos simples, criativos e educativos para ajudar crianças a aprenderem brincando de forma leve e divertida.
+              </p>
+              <p className="text-gray-600 text-base leading-relaxed">
+                Suas dinâmicas já ajudaram <span className="font-bold text-[#1E3A8A]">milhares de pais e professoras</span> a criarem momentos educativos inesquecíveis dentro e fora da sala de aula.
+              </p>
+            </div>
+
+            {/* Cards de autoridade */}
+            <div className="flex flex-col sm:flex-row gap-4 w-full max-w-xl">
+              {[
+                { emoji: "🧪", text: "+8 anos criando atividades educativas" },
+                { emoji: "👩‍🏫", text: "Milhares de crianças impactadas" },
+              ].map((card, i) => (
+                <div
+                  key={i}
+                  className="flex-1 flex items-center gap-4 bg-white border border-blue-100 rounded-2xl px-6 py-5 shadow-[0_4px_20px_rgba(30,58,138,0.08)]"
+                >
+                  <span className="text-3xl shrink-0">{card.emoji}</span>
+                  <p className="font-bold text-[#1E3A8A] text-sm leading-snug">{card.text}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* 6. GARANTIA */}
       <section className="py-16 bg-white">
         <div className="container mx-auto px-4">
