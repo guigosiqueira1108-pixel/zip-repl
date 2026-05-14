@@ -202,118 +202,154 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Card Premium Central */}
-          <div className="max-w-2xl mx-auto w-full relative" data-testid="card-plan-complete">
-            {/* Glow effect behind card */}
-            <div className="absolute inset-0 bg-[#FCD34D]/30 blur-3xl rounded-3xl scale-110 pointer-events-none"></div>
+          <div className="flex flex-col lg:flex-row justify-center gap-6 max-w-5xl mx-auto items-start">
 
-            <div className="relative border-4 border-[#FCD34D] rounded-3xl overflow-hidden shadow-2xl">
-              {/* Top badge */}
-              <div className="bg-[#FCD34D] text-[#1E3A8A] text-center py-3 font-black uppercase tracking-widest text-sm">
-                Recomendado • Oferta Mais Completa • Melhor Custo-Benefício
+            {/* PLANO BÁSICO */}
+            <div className="w-full lg:w-72 bg-white/10 backdrop-blur border-2 border-white/20 rounded-2xl p-6 flex flex-col lg:mt-12" data-testid="card-plan-basic">
+              <div className="mb-4">
+                <span className="text-xs font-bold uppercase tracking-widest text-blue-200">Versão Essencial</span>
+                <h3 className="text-xl font-bold text-white mt-1">PLANO BÁSICO</h3>
               </div>
+              <div className="mb-5">
+                <span className="text-white/50 line-through text-sm block">De R$ 97,00</span>
+                <div className="flex items-baseline text-white">
+                  <span className="text-lg font-bold mr-1">R$</span>
+                  <span className="text-5xl font-black">9,90</span>
+                </div>
+              </div>
+              <ul className="space-y-3 mb-6 flex-1">
+                {["+100 Dinâmicas Científicas", "Acesso Imediato", "Passo a Passo Simples"].map((item, i) => (
+                  <li key={i} className="flex items-center gap-2 text-white/80 text-sm">
+                    <div className="w-5 h-5 rounded-full bg-white/20 flex items-center justify-center shrink-0">
+                      <Check size={12} className="text-white" />
+                    </div>
+                    {item}
+                  </li>
+                ))}
+                <li className="flex items-center gap-2 text-white/30 text-sm line-through">
+                  <SearchX size={14} className="shrink-0" /> Bônus exclusivos
+                </li>
+                <li className="flex items-center gap-2 text-white/30 text-sm line-through">
+                  <SearchX size={14} className="shrink-0" /> Atualizações futuras
+                </li>
+              </ul>
+              <Button size="sm" variant="outline" className="w-full font-bold border-white/30 text-white hover:bg-white/10 bg-transparent h-11" data-testid="button-buy-basic">
+                COMEÇAR AGORA
+              </Button>
+            </div>
 
-              <div className="bg-white p-8 md:p-10">
-                {/* Header */}
-                <div className="text-center mb-8">
-                  <h3 className="text-3xl font-black text-[#1E3A8A] mb-1">PLANO COMPLETO</h3>
-                  <p className="text-gray-500 text-base">Tudo o que você precisa + todos os bônus exclusivos</p>
+            {/* PLANO PREMIUM */}
+            <div className="flex-1 relative" data-testid="card-plan-complete">
+              {/* Glow */}
+              <div className="absolute inset-0 bg-[#FCD34D]/25 blur-3xl rounded-3xl scale-105 pointer-events-none"></div>
+
+              <div className="relative border-4 border-[#FCD34D] rounded-3xl overflow-hidden shadow-2xl">
+                {/* Top badge */}
+                <div className="bg-[#FCD34D] text-[#1E3A8A] text-center py-3 font-black uppercase tracking-widest text-sm">
+                  MAIS VENDIDO • Melhor Oferta • Maior Valor
                 </div>
 
-                {/* Price */}
-                <div className="text-center mb-8 bg-gradient-to-br from-[#1E3A8A]/5 to-[#7C3AED]/5 rounded-2xl p-6 border border-blue-100">
-                  <span className="text-gray-400 line-through text-lg block mb-1">De R$ 197,00</span>
-                  <div className="flex items-baseline justify-center text-[#1E3A8A]">
-                    <span className="text-3xl font-bold mr-1">R$</span>
-                    <span className="text-8xl font-black leading-none">27</span>
-                    <span className="text-3xl font-bold self-end mb-2">,00</span>
+                <div className="bg-white p-7 md:p-9">
+                  <div className="text-center mb-6">
+                    <h3 className="text-3xl font-black text-[#1E3A8A] mb-1">PLANO PREMIUM</h3>
+                    <p className="text-gray-500">Tudo + todos os bônus exclusivos incluídos</p>
                   </div>
-                  <span className="text-green-600 font-bold text-sm block mt-2">Pagamento único • Acesso vitalício</span>
-                </div>
 
-                {/* Main items */}
-                <div className="mb-6">
-                  <p className="text-xs font-bold text-gray-400 uppercase tracking-widest mb-4">O que está incluído:</p>
-                  <ul className="space-y-3">
+                  {/* Price */}
+                  <div className="text-center mb-7 bg-gradient-to-br from-[#1E3A8A]/5 to-[#7C3AED]/5 rounded-2xl p-5 border border-blue-100">
+                    <span className="text-gray-400 line-through text-base block mb-1">De R$ 197,00</span>
+                    <div className="flex items-baseline justify-center text-[#1E3A8A]">
+                      <span className="text-2xl font-bold mr-1">R$</span>
+                      <span className="text-8xl font-black leading-none">27</span>
+                      <span className="text-2xl font-bold self-end mb-2">,00</span>
+                    </div>
+                    <span className="text-green-600 font-bold text-sm block mt-2">Pagamento único • Acesso vitalício</span>
+                  </div>
+
+                  {/* Main items */}
+                  <div className="mb-6">
+                    <p className="text-xs font-bold text-gray-400 uppercase tracking-widest mb-3">Incluído no plano:</p>
+                    <ul className="grid grid-cols-1 md:grid-cols-2 gap-2">
+                      {[
+                        "+100 Dinâmicas Científicas",
+                        "Experimentos Divertidos",
+                        "Passo a Passo Completo",
+                        "Explicações Científicas",
+                        "Materiais Simples de Encontrar",
+                        "Acesso Vitalício",
+                        "Atualizações Futuras",
+                        "Arquivo Digital Completo",
+                      ].map((item, i) => (
+                        <li key={i} className="flex items-center gap-2 text-gray-800 font-medium text-sm">
+                          <div className="w-5 h-5 rounded-full bg-green-100 flex items-center justify-center shrink-0">
+                            <Check className="text-green-600" size={12} />
+                          </div>
+                          {item}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  {/* Bonus divider */}
+                  <div className="relative my-6">
+                    <div className="absolute inset-0 flex items-center">
+                      <div className="w-full border-t-2 border-dashed border-[#7C3AED]/30"></div>
+                    </div>
+                    <div className="relative flex justify-center">
+                      <div className="bg-gradient-to-r from-[#7C3AED] to-[#4C1D95] text-white px-5 py-1.5 rounded-full font-black text-xs uppercase tracking-wider shadow-lg">
+                        + 4 BÔNUS EXCLUSIVOS GRÁTIS
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Bonus mini-cards */}
+                  <div className="space-y-2 mb-7">
                     {[
-                      "+100 Dinâmicas Científicas completas",
-                      "Experimentos Divertidos testados e aprovados",
-                      "Passo a Passo Simples e ilustrado",
-                      "Explicações Científicas fáceis de entender",
-                      "Materiais Simples que você já tem em casa",
-                      "Arquivo Digital (PDF) — acesso imediato",
-                      "Acesso Vitalício — para sempre",
-                      "Atualizações Futuras incluídas",
-                    ].map((item, i) => (
-                      <li key={i} className="flex items-center gap-3 text-gray-800 font-medium">
-                        <div className="w-6 h-6 rounded-full bg-green-100 flex items-center justify-center shrink-0">
-                          <Check className="text-green-600" size={14} />
+                      { title: "Manual do Pequeno Cientista", val: "R$ 47", icon: FileText, color: "from-blue-500 to-blue-700" },
+                      { title: "+30 Curiosidades Científicas", val: "R$ 37", icon: Atom, color: "from-purple-500 to-purple-700" },
+                      { title: "Curiosidades dos Dinossauros", val: "R$ 27", icon: FlaskConical, color: "from-green-500 to-green-700" },
+                      { title: "Quadro de +40 Missões Científicas", val: "R$ 47", icon: Award, color: "from-orange-500 to-orange-700" },
+                    ].map((bonus, i) => (
+                      <div key={i} className="flex items-center gap-3 bg-gradient-to-r from-[#7C3AED]/5 to-[#4C1D95]/5 border border-[#7C3AED]/20 rounded-xl p-3" data-testid={`bonus-item-${i}`}>
+                        <div className={`w-9 h-9 rounded-xl bg-gradient-to-br ${bonus.color} flex items-center justify-center shrink-0 shadow-md`}>
+                          <bonus.icon size={16} className="text-white" />
                         </div>
-                        <span>{item}</span>
-                      </li>
+                        <div className="flex-1 min-w-0">
+                          <p className="font-bold text-gray-800 text-sm leading-tight">{bonus.title}</p>
+                          <p className="text-gray-400 text-xs line-through">Valor: {bonus.val}</p>
+                        </div>
+                        <div className="bg-[#10B981] text-white text-xs font-black px-2.5 py-1 rounded-full uppercase shrink-0">
+                          GRÁTIS
+                        </div>
+                      </div>
                     ))}
-                  </ul>
-                </div>
-
-                {/* Divider */}
-                <div className="relative my-8">
-                  <div className="absolute inset-0 flex items-center">
-                    <div className="w-full border-t-2 border-dashed border-[#7C3AED]/30"></div>
                   </div>
-                  <div className="relative flex justify-center">
-                    <div className="bg-gradient-to-r from-[#7C3AED] to-[#4C1D95] text-white px-6 py-2 rounded-full font-black text-sm uppercase tracking-wider shadow-lg">
-                      + 4 BÔNUS EXCLUSIVOS GRÁTIS
-                    </div>
+
+                  {/* Total value */}
+                  <div className="bg-yellow-50 border-2 border-yellow-300 rounded-2xl p-4 mb-7 text-center">
+                    <p className="text-xs text-gray-500 mb-1">Valor total de tudo que você recebe:</p>
+                    <p className="text-xl font-black text-gray-400 line-through">R$ 355,00</p>
+                    <p className="text-2xl font-black text-[#10B981] mt-1">Você paga apenas: R$ 27,00</p>
+                    <p className="text-xs text-gray-500 mt-1">Economia de R$ 328,00 — 92% OFF</p>
                   </div>
-                </div>
 
-                {/* Bonus mini-cards */}
-                <div className="space-y-3 mb-8">
-                  {[
-                    { title: "Manual do Pequeno Cientista", val: "R$ 47", icon: FileText, color: "from-blue-500 to-blue-700" },
-                    { title: "+30 Curiosidades Científicas", val: "R$ 37", icon: Atom, color: "from-purple-500 to-purple-700" },
-                    { title: "Curiosidades dos Dinossauros", val: "R$ 27", icon: FlaskConical, color: "from-green-500 to-green-700" },
-                    { title: "Quadro de +40 Missões Científicas", val: "R$ 47", icon: Award, color: "from-orange-500 to-orange-700" },
-                  ].map((bonus, i) => (
-                    <div key={i} className="flex items-center gap-4 bg-gradient-to-r from-[#7C3AED]/5 to-[#4C1D95]/5 border border-[#7C3AED]/20 rounded-2xl p-4" data-testid={`bonus-item-${i}`}>
-                      <div className={`w-10 h-10 rounded-xl bg-gradient-to-br ${bonus.color} flex items-center justify-center shrink-0 shadow-md`}>
-                        <bonus.icon size={18} className="text-white" />
-                      </div>
-                      <div className="flex-1 min-w-0">
-                        <p className="font-bold text-gray-800 text-sm leading-tight">{bonus.title}</p>
-                        <p className="text-gray-400 text-xs line-through">Valor: {bonus.val}</p>
-                      </div>
-                      <div className="bg-[#10B981] text-white text-xs font-black px-3 py-1.5 rounded-full uppercase shrink-0 shadow-sm">
-                        GRÁTIS
-                      </div>
-                    </div>
-                  ))}
-                </div>
+                  <Button
+                    size="lg"
+                    className="w-full bg-[#10B981] hover:bg-[#059669] text-white text-xl font-black h-18 py-5 rounded-2xl shadow-xl pulse-glow mb-4"
+                    data-testid="button-buy-complete"
+                  >
+                    QUERO O PLANO COMPLETO
+                  </Button>
 
-                {/* Total value */}
-                <div className="bg-yellow-50 border-2 border-yellow-300 rounded-2xl p-4 mb-8 text-center">
-                  <p className="text-sm text-gray-500 mb-1">Valor total de tudo que você recebe:</p>
-                  <p className="text-2xl font-black text-gray-400 line-through">R$ 355,00</p>
-                  <p className="text-3xl font-black text-[#10B981] mt-1">Você paga: R$ 27,00</p>
-                  <p className="text-xs text-gray-500 mt-1">Economia de R$ 328,00 — 92% OFF</p>
-                </div>
-
-                {/* CTA */}
-                <Button
-                  size="lg"
-                  className="w-full bg-[#10B981] hover:bg-[#059669] text-white text-2xl font-black h-20 rounded-2xl shadow-xl pulse-glow mb-4"
-                  data-testid="button-buy-complete"
-                >
-                  QUERO ACESSO AGORA POR R$ 27,00
-                </Button>
-
-                <div className="flex items-center justify-center gap-6 text-gray-400 text-sm">
-                  <div className="flex items-center gap-1"><Lock size={14} /> Pagamento Seguro</div>
-                  <div className="flex items-center gap-1"><ShieldCheck size={14} /> Garantia 7 dias</div>
-                  <div className="flex items-center gap-1"><Download size={14} /> Acesso Imediato</div>
+                  <div className="flex items-center justify-center gap-4 text-gray-400 text-xs">
+                    <div className="flex items-center gap-1"><Lock size={12} /> Pagamento Seguro</div>
+                    <div className="flex items-center gap-1"><ShieldCheck size={12} /> Garantia 7 dias</div>
+                    <div className="flex items-center gap-1"><Download size={12} /> Acesso Imediato</div>
+                  </div>
                 </div>
               </div>
             </div>
+
           </div>
         </div>
       </section>
