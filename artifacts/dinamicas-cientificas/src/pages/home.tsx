@@ -18,7 +18,7 @@ import UpgradePopup from "@/components/UpgradePopup";
 
 const CHECKOUT_BASIC = "#";
 const CHECKOUT_COMPLETE = "#";
-const VSL_URL = ""; // Cole aqui o link embed do seu vídeo (ex: https://www.youtube.com/embed/SEU_ID)
+const VSL_URL = "/images/vsl.mp4";
 
 export default function Home() {
   const [upgradePopupOpen, setUpgradePopupOpen] = useState(false);
@@ -84,13 +84,22 @@ export default function Home() {
               <div className="mx-auto mb-10 rounded-2xl overflow-hidden shadow-2xl border-4 border-white/20" style={{ width: "min(340px, 100%)" }}>
                 <div className="relative w-full" style={{ paddingBottom: "177.78%" }}>
                   {VSL_URL ? (
-                    <iframe
-                      src={VSL_URL}
-                      className="absolute inset-0 w-full h-full"
-                      allow="autoplay; fullscreen; picture-in-picture"
-                      allowFullScreen
-                      title="VSL"
-                    />
+                    VSL_URL.endsWith(".mp4") || VSL_URL.endsWith(".webm") || VSL_URL.endsWith(".mov") ? (
+                      <video
+                        src={VSL_URL}
+                        className="absolute inset-0 w-full h-full object-cover"
+                        controls
+                        playsInline
+                      />
+                    ) : (
+                      <iframe
+                        src={VSL_URL}
+                        className="absolute inset-0 w-full h-full"
+                        allow="autoplay; fullscreen; picture-in-picture"
+                        allowFullScreen
+                        title="VSL"
+                      />
+                    )
                   ) : (
                     <div className="absolute inset-0 flex flex-col items-center justify-center bg-black/40 backdrop-blur-sm">
                       <div className="w-16 h-16 rounded-full bg-white/20 border-2 border-white/40 flex items-center justify-center mb-3">
