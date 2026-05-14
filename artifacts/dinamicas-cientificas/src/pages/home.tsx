@@ -509,6 +509,7 @@ export default function Home() {
                   {/* CTA */}
                   <Button
                     size="lg"
+                    onClick={() => window.open(CHECKOUT_COMPLETE, "_blank")}
                     className="w-full bg-[#10B981] hover:bg-[#059669] text-white text-xl font-black py-6 rounded-xl shadow-xl pulse-glow mb-3"
                     data-testid="button-buy-complete"
                   >
