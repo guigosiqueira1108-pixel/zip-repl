@@ -56,7 +56,7 @@ export default function Home() {
 
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-black mb-6 leading-tight">
                 <span className="text-yellow-400">+100 Dinâmicas</span><br />
-                que tornam o aprendizado 5x mais criativo para qualquer jovem
+                que tornam o <span className="text-yellow-400">aprendizado</span> <span className="text-yellow-400">5x</span> mais <span className="text-yellow-400">criativo</span> para qualquer jovem
               </h1>
 
               <p className="text-xl text-blue-100 mb-10 max-w-2xl mx-auto font-medium">
