@@ -187,6 +187,15 @@ export default function Home() {
       {/* 5. OFERTA */}
       <section id="pricing" className="py-24 bg-[#1E3A8A] relative">
         <div className="container mx-auto px-4 relative z-10">
+          <div className="text-center mb-8">
+            <h2 className="text-3xl md:text-4xl font-black text-white mb-6">
+              Escolha Seu <span className="text-[#FCD34D]">Plano</span>
+            </h2>
+            <div className="inline-flex items-center gap-3 bg-red-50 border border-red-200 text-red-700 font-black uppercase tracking-wider text-sm px-6 py-3 rounded-xl">
+              <span className="text-xl">⚠️</span>
+              Últimas unidades por esse valor promocional
+            </div>
+          </div>
           <div className="flex flex-col lg:flex-row justify-center gap-6 max-w-5xl mx-auto items-stretch">
 
             {/* PLANO BÁSICO */}
