@@ -86,7 +86,7 @@ export default function Home() {
       <section className="py-20 bg-white">
         <div className="container mx-auto px-4">
           <div className="text-center max-w-3xl mx-auto mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-[#1E3A8A] mb-4">O que você vai receber</h2>
+            <h2 className="text-3xl md:text-4xl font-bold text-[#1E3A8A] mb-4">O que você vai <span className="text-[#FCD34D]">receber</span></h2>
             <div className="w-24 h-1.5 bg-[#10B981] mx-auto rounded-full mb-6"></div>
             <p className="text-gray-600 text-lg">Tudo o que você precisa para transformar o aprendizado do seu filho em diversão científica.</p>
           </div>
@@ -101,16 +101,16 @@ export default function Home() {
             ].map((item, i) => (
               <motion.div
                 key={i}
-                whileHover={{ y: -4 }}
-                className="flex gap-4 p-6 rounded-2xl border border-gray-100 bg-white shadow-sm hover:shadow-md transition-all"
+                whileHover={{ y: -5, boxShadow: "0 12px 32px rgba(0,0,0,0.10)" }}
+                className="flex gap-4 p-6 rounded-2xl border border-gray-200 bg-white shadow-[0_2px_12px_rgba(0,0,0,0.07)] transition-all duration-200"
                 data-testid={`card-receive-${i}`}
               >
                 <div className={`w-12 h-12 shrink-0 rounded-xl flex items-center justify-center ${item.color}`}>
                   <item.icon size={24} />
                 </div>
                 <div>
-                  <h3 className="font-bold text-lg text-gray-800 mb-1">{item.title}</h3>
-                  <p className="text-sm text-gray-600">{item.desc}</p>
+                  <h3 className="font-black text-lg text-gray-900 mb-1">{item.title}</h3>
+                  <p className="text-sm text-gray-600 leading-relaxed">{item.desc}</p>
                 </div>
               </motion.div>
             ))}
