@@ -59,20 +59,6 @@ export default function Home() {
                   </Button>
                 </div>
 
-                <div className="flex flex-col items-center lg:items-start gap-4">
-                  <div className="flex gap-1 text-yellow-400">
-                    {[1,2,3,4,5].map(i => <Star key={i} size={24} fill="currentColor" />)}
-                  </div>
-                  <p className="text-sm text-blue-200 font-medium">
-                    Mais de 5.000 famílias já transformaram o aprendizado
-                  </p>
-                </div>
-                
-                <div className="flex flex-wrap justify-center lg:justify-start gap-4 mt-8 opacity-80">
-                  <div className="flex items-center gap-2 text-sm"><Award size={16}/> Acesso Vitalício</div>
-                  <div className="flex items-center gap-2 text-sm"><ShieldCheck size={16}/> Garantia 7 dias</div>
-                  <div className="flex items-center gap-2 text-sm"><Download size={16}/> Download Imediato</div>
-                </div>
               </motion.div>
             </div>
             
