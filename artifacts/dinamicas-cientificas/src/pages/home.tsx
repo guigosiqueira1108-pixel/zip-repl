@@ -81,7 +81,6 @@ export default function Home() {
               { title: "Passo a Passo Simples", desc: "Instruções claras e ilustradas que qualquer pessoa consegue seguir.", icon: CircleCheck, color: "bg-green-100 text-green-600" },
               { title: "Materiais Fáceis", desc: "Use vinagre, bicarbonato, corante e outros itens que você já tem em casa.", icon: SearchX, color: "bg-yellow-100 text-yellow-600" },
               { title: "Explicações Científicas", desc: "O \"por que\" de cada experimento, explicado de forma simples para crianças.", icon: Atom, color: "bg-pink-100 text-pink-600" },
-              { title: "Arquivo Digital (PDF)", desc: "Acesse no celular, tablet ou computador — ou imprima em casa.", icon: Download, color: "bg-orange-100 text-orange-600" },
             ].map((item, i) => (
               <motion.div
                 key={i}
