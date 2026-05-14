@@ -3,7 +3,8 @@ import { motion } from "framer-motion";
 import {
   Star, FlaskConical, ShieldCheck,
   Download, Award, SearchX,
-  CircleCheck, FileText, Check, Lock, Atom, Rocket
+  CircleCheck, FileText, Check, Lock, Atom, Rocket,
+  Lightbulb, BrainCircuit, Heart
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
