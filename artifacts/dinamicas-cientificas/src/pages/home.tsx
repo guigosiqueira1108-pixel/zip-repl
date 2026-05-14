@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useRef } from "react";
 import { motion } from "framer-motion";
 import {
   Star, FlaskConical, ShieldCheck,
@@ -22,6 +22,38 @@ const VSL_URL = "/images/vsl.mp4";
 
 export default function Home() {
   const [upgradePopupOpen, setUpgradePopupOpen] = useState(false);
+  const [isPlaying, setIsPlaying] = useState(false);
+  const [isMuted, setIsMuted] = useState(false);
+  const [volume, setVolume] = useState(1);
+  const videoRef = useRef<HTMLVideoElement>(null);
+
+  const togglePlay = () => {
+    if (!videoRef.current) return;
+    if (isPlaying) {
+      videoRef.current.pause();
+    } else {
+      videoRef.current.play();
+    }
+    setIsPlaying(!isPlaying);
+  };
+
+  const handleVolumeChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const val = parseFloat(e.target.value);
+    setVolume(val);
+    if (videoRef.current) videoRef.current.volume = val;
+    setIsMuted(val === 0);
+  };
+
+  const toggleMute = () => {
+    if (!videoRef.current) return;
+    const newMuted = !isMuted;
+    setIsMuted(newMuted);
+    videoRef.current.muted = newMuted;
+    if (!newMuted && volume === 0) {
+      setVolume(0.5);
+      videoRef.current.volume = 0.5;
+    }
+  };
 
   const scrollToPricing = () => {
     document.getElementById("pricing")?.scrollIntoView({ behavior: "smooth" });
@@ -81,35 +113,70 @@ export default function Home() {
               </p>
 
               {/* VSL */}
-              <div className="mx-auto mb-10 rounded-2xl overflow-hidden shadow-2xl border-4 border-white/20" style={{ width: "min(340px, 100%)" }}>
+              <div className="mx-auto mb-10 rounded-2xl overflow-hidden shadow-2xl border-4 border-white/20 bg-black relative group" style={{ width: "min(340px, 100%)" }}>
                 <div className="relative w-full" style={{ paddingBottom: "177.78%" }}>
-                  {VSL_URL ? (
-                    VSL_URL.endsWith(".mp4") || VSL_URL.endsWith(".webm") || VSL_URL.endsWith(".mov") ? (
-                      <video
-                        src={VSL_URL}
-                        className="absolute inset-0 w-full h-full object-cover"
-                        controls
-                        playsInline
-                      />
-                    ) : (
-                      <iframe
-                        src={VSL_URL}
-                        className="absolute inset-0 w-full h-full"
-                        allow="autoplay; fullscreen; picture-in-picture"
-                        allowFullScreen
-                        title="VSL"
-                      />
-                    )
-                  ) : (
-                    <div className="absolute inset-0 flex flex-col items-center justify-center bg-black/40 backdrop-blur-sm">
-                      <div className="w-16 h-16 rounded-full bg-white/20 border-2 border-white/40 flex items-center justify-center mb-3">
-                        <svg className="w-7 h-7 text-white ml-1" fill="currentColor" viewBox="0 0 24 24">
+                  <video
+                    ref={videoRef}
+                    src={VSL_URL}
+                    className="absolute inset-0 w-full h-full object-cover"
+                    playsInline
+                    onEnded={() => setIsPlaying(false)}
+                  />
+
+                  {/* Play button overlay */}
+                  {!isPlaying && (
+                    <button
+                      onClick={togglePlay}
+                      className="absolute inset-0 flex items-center justify-center z-10"
+                    >
+                      <div className="w-20 h-20 rounded-full bg-white/20 border-2 border-white/60 backdrop-blur-sm flex items-center justify-center shadow-2xl hover:bg-white/30 hover:scale-110 transition-all duration-200">
+                        <svg className="w-9 h-9 text-white ml-1.5" fill="currentColor" viewBox="0 0 24 24">
                           <path d="M8 5v14l11-7z" />
                         </svg>
                       </div>
-                      <p className="text-white/70 text-sm font-medium">Cole o link do seu vídeo em <code className="bg-white/10 px-1 rounded">VSL_URL</code></p>
-                    </div>
+                    </button>
                   )}
+
+                  {/* Pause button (visible on hover when playing) */}
+                  {isPlaying && (
+                    <button
+                      onClick={togglePlay}
+                      className="absolute inset-0 flex items-center justify-center z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-200"
+                    >
+                      <div className="w-16 h-16 rounded-full bg-black/30 border border-white/30 backdrop-blur-sm flex items-center justify-center gap-1.5">
+                        <div className="w-1.5 h-6 bg-white rounded-full" />
+                        <div className="w-1.5 h-6 bg-white rounded-full" />
+                      </div>
+                    </button>
+                  )}
+
+                  {/* Volume control — bottom right corner */}
+                  <div className="absolute bottom-3 right-3 z-20 flex items-center gap-2 bg-black/50 backdrop-blur-sm rounded-full px-3 py-1.5">
+                    <button onClick={toggleMute} className="text-white hover:text-yellow-300 transition-colors">
+                      {isMuted || volume === 0 ? (
+                        <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                          <path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/>
+                        </svg>
+                      ) : volume < 0.5 ? (
+                        <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                          <path d="M18.5 12c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM5 9v6h4l5 5V4L9 9H5z"/>
+                        </svg>
+                      ) : (
+                        <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                          <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>
+                        </svg>
+                      )}
+                    </button>
+                    <input
+                      type="range"
+                      min="0"
+                      max="1"
+                      step="0.05"
+                      value={isMuted ? 0 : volume}
+                      onChange={handleVolumeChange}
+                      className="w-16 h-1 accent-yellow-400 cursor-pointer"
+                    />
+                  </div>
                 </div>
               </div>
 
