@@ -389,7 +389,7 @@ export default function Home() {
             <div className="bg-white/10 px-4 py-2 rounded flex items-center gap-2 text-sm">Boleto</div>
           </div>
           <div className="space-y-2 text-sm">
-            <p>© 2025 Dinâmicas Científicas. Todos os direitos reservados.</p>
+            <p>© 2026 Dinâmicas Científicas. Todos os direitos reservados.</p>
             <div className="flex flex-wrap justify-center gap-4 mt-4">
               <a href="#" className="hover:text-white transition-colors">suporte@dinamicascientificas.com</a>
               <span>•</span>
