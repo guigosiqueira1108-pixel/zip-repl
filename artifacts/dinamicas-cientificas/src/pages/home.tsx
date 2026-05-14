@@ -311,7 +311,10 @@ export default function Home() {
                   <div className="space-y-2 mb-6">
                     {[
                       { icon: FlaskConical, label: "Ciência na prática com materiais de casa", color: "text-blue-500" },
-                      { icon: Download, label: "Entrega Imediata por e-mail", color: "text-purple-500" },
+                      { icon: Download, label: "Entrega Imediata", color: "text-purple-500" },
+                      { icon: Lightbulb, label: "Para Ensino Fundamental e Médio", color: "text-yellow-500" },
+                      { icon: BrainCircuit, label: "Alinhado às diretrizes da BNCC", color: "text-orange-500" },
+                      { icon: Heart, label: "Suporte 24h", color: "text-pink-500" },
                       { icon: ShieldCheck, label: "Garantia de 7 dias", color: "text-[#1E3A8A]" },
                     ].map((feat, i) => (
                       <div key={i} className="flex items-center gap-3">
