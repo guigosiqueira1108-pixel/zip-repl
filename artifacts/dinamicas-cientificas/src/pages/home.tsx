@@ -149,9 +149,9 @@ export default function Home() {
                       onClick={togglePlay}
                       className="absolute inset-0 flex items-center justify-center z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-200"
                     >
-                      <div className="w-16 h-16 rounded-full bg-black/30 border border-white/30 backdrop-blur-sm flex items-center justify-center gap-1.5">
-                        <div className="w-1.5 h-6 bg-white rounded-full" />
-                        <div className="w-1.5 h-6 bg-white rounded-full" />
+                      <div className="w-16 h-16 rounded-full bg-[#FCD34D] flex items-center justify-center gap-1.5">
+                        <div className="w-1.5 h-6 bg-[#1E3A8A] rounded-full" />
+                        <div className="w-1.5 h-6 bg-[#1E3A8A] rounded-full" />
                       </div>
                     </button>
                   )}
