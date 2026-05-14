@@ -208,8 +208,7 @@ export default function Home() {
             {/* PLANO BÁSICO */}
             <div className="flex-1 bg-white border-2 border-gray-200 rounded-2xl p-6 flex flex-col" data-testid="card-plan-basic">
               <div className="mb-4">
-                <span className="text-xs font-bold uppercase tracking-widest text-gray-400">Versão Essencial</span>
-                <h3 className="text-xl font-bold text-[#1E3A8A] mt-1">PLANO BÁSICO</h3>
+                <h3 className="text-xl font-bold text-[#1E3A8A]">PLANO BÁSICO</h3>
               </div>
               <div className="mb-5">
                 <span className="text-gray-400 line-through text-sm block">De R$ 97,00</span>
