@@ -501,7 +501,7 @@ export default function Home() {
       <section className="py-20 bg-gray-50">
         <div className="container mx-auto px-4 max-w-3xl">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-[#1E3A8A] mb-4">Dúvidas Frequentes</h2>
+            <h2 className="text-3xl md:text-4xl font-bold text-[#1E3A8A] mb-4">Dúvidas <span className="text-[#FCD34D]">Frequentes</span></h2>
             <div className="w-24 h-1.5 bg-[#FCD34D] mx-auto rounded-full"></div>
           </div>
           <Accordion type="single" collapsible className="w-full space-y-4">
