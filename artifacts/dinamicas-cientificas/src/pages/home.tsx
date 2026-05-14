@@ -127,12 +127,18 @@ export default function Home() {
                   {!isPlaying && (
                     <button
                       onClick={togglePlay}
-                      className="absolute inset-0 flex items-center justify-center z-10"
+                      className="absolute inset-0 flex flex-col items-center justify-center z-10 bg-black/60 gap-4"
                     >
-                      <div className="w-20 h-20 rounded-full bg-white/20 border-2 border-white/60 backdrop-blur-sm flex items-center justify-center shadow-2xl hover:bg-white/30 hover:scale-110 transition-all duration-200">
+                      <div className="w-20 h-20 rounded-full bg-[#1a8a99] flex items-center justify-center shadow-2xl hover:bg-[#1fa3b5] hover:scale-105 transition-all duration-200">
                         <svg className="w-9 h-9 text-white ml-1.5" fill="currentColor" viewBox="0 0 24 24">
                           <path d="M8 5v14l11-7z" />
                         </svg>
+                      </div>
+                      <div className="flex flex-col items-center gap-1">
+                        <span className="text-3xl">🎬</span>
+                        <p className="text-white font-black text-lg text-center leading-tight px-4 drop-shadow-lg">
+                          Clique aqui para assistir o vídeo!
+                        </p>
                       </div>
                     </button>
                   )}
