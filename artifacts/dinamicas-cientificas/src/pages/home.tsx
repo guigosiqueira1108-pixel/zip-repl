@@ -81,8 +81,8 @@ export default function Home() {
               </p>
 
               {/* VSL */}
-              <div className="w-full max-w-2xl mx-auto mb-10 rounded-2xl overflow-hidden shadow-2xl border-4 border-white/20">
-                <div className="relative w-full" style={{ paddingBottom: "56.25%" }}>
+              <div className="mx-auto mb-10 rounded-2xl overflow-hidden shadow-2xl border-4 border-white/20" style={{ width: "min(340px, 100%)" }}>
+                <div className="relative w-full" style={{ paddingBottom: "177.78%" }}>
                   {VSL_URL ? (
                     <iframe
                       src={VSL_URL}
