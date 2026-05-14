@@ -317,7 +317,7 @@ export default function Home() {
                 </li>
               </ul>
               <Button size="lg" onClick={handleBasicClick} className="w-full font-black bg-[#10B981] hover:bg-[#059669] text-white h-14 rounded-2xl shadow-xl pulse-glow" data-testid="button-buy-basic">
-                COMEÇAR AGORA
+                COMPRAR AGORA
               </Button>
             </div>
 
