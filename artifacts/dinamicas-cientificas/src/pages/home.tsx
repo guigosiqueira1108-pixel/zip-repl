@@ -69,10 +69,6 @@ export default function Home() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
             >
-              <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-full mb-6 border border-white/20">
-                <Star className="text-yellow-400" size={16} fill="currentColor" />
-                <span className="text-sm font-semibold tracking-wider uppercase text-yellow-100">+100 Atividades</span>
-              </div>
 
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-black mb-6 leading-tight">
                 <span className="text-yellow-400">+100 Dinâmicas</span><br />
