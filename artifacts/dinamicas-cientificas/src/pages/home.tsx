@@ -115,25 +115,27 @@ export default function Home() {
             <p className="text-purple-100 text-lg">Comprando agora, você leva esses materiais complementares de graça.</p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto mb-12">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-5 max-w-5xl mx-auto mb-12">
             {[
-              { title: "Manual do Pequeno Cientista", val: "R$ 47" },
-              { title: "+30 Curiosidades Científicas", val: "R$ 37" },
-              { title: "Curiosidades dos Dinossauros", val: "R$ 27" },
-              { title: "Quadro de +40 Missões", val: "R$ 47" },
+              { title: "Manual do Pequeno Cientista", val: "R$ 47", img: "/images/bonus-manual-cientista.png" },
+              { title: "+30 Curiosidades Científicas", val: "R$ 37", img: "/images/bonus-curiosidades.png" },
+              { title: "Curiosidades dos Dinossauros", val: "R$ 27", img: "/images/bonus-dinossauros.png" },
+              { title: "Quadro de +40 Missões Científicas", val: "R$ 47", img: "/images/bonus-missoes.png" },
             ].map((bonus, i) => (
-              <div key={i} className="bg-white/10 backdrop-blur-md border border-white/20 p-6 rounded-2xl flex items-center justify-between hover:bg-white/20 transition-colors" data-testid={`card-bonus-${i}`}>
-                <div className="flex items-center gap-4">
-                  <div className="w-10 h-10 bg-[#FCD34D] text-[#4C1D95] rounded-full flex items-center justify-center font-bold shrink-0">
-                    <Check size={20} />
-                  </div>
-                  <div>
-                    <h3 className="font-bold text-lg">{bonus.title}</h3>
-                    <p className="text-purple-200 text-sm line-through opacity-70">Valor: {bonus.val}</p>
-                  </div>
+              <div key={i} className="relative flex flex-col rounded-2xl overflow-hidden shadow-2xl group hover:scale-105 transition-transform duration-300" data-testid={`card-bonus-${i}`}>
+                <img
+                  src={bonus.img}
+                  alt={bonus.title}
+                  className="w-full object-cover"
+                />
+                <div className="absolute top-3 left-3">
+                  <span className="bg-[#FCD34D] text-[#4C1D95] text-[10px] font-black px-2.5 py-1 rounded-full uppercase tracking-wider shadow-lg">
+                    BÔNUS GRÁTIS
+                  </span>
                 </div>
-                <div className="bg-[#10B981] text-white text-xs font-bold px-3 py-1 rounded-full uppercase shrink-0 ml-2">
-                  Grátis
+                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent p-3">
+                  <p className="text-white font-bold text-xs leading-tight">{bonus.title}</p>
+                  <p className="text-gray-300 text-[10px] line-through mt-0.5">Valor: {bonus.val}</p>
                 </div>
               </div>
             ))}
