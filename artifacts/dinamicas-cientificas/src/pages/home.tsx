@@ -167,6 +167,76 @@ export default function Home() {
         </div>
       </section>
 
+      {/* 3.5 DOR + SOLUÇÃO */}
+      <section className="py-20 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="text-center max-w-2xl mx-auto mb-14">
+            <h2 className="text-3xl md:text-4xl font-black text-[#1E3A8A] leading-tight">
+              Seu Filho Também <span className="text-red-500">Está Assim?</span>
+            </h2>
+            <p className="text-gray-500 mt-3 text-base">Se você se identificou com alguma situação abaixo, temos a solução perfeita.</p>
+          </div>
+
+          <div className="max-w-5xl mx-auto grid md:grid-cols-3 gap-5 mb-6">
+            {[
+              { emoji: "📱", title: "Muito tempo no celular", text: "Seu filho passa horas nas telas e perde o interesse por atividades educativas?" },
+              { emoji: "😩", title: "Falta de atividades criativas", text: "Difícil encontrar brincadeiras que realmente prendam a atenção das crianças." },
+              { emoji: "🧠", title: "Pouco interesse em aprender", text: "Muitas crianças acham aprendizado algo chato e cansativo." },
+            ].map((card, i) => (
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, y: 24 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.4, delay: i * 0.1 }}
+                className="bg-red-50 border border-red-100 rounded-3xl p-7 shadow-sm hover:shadow-md transition-all"
+              >
+                <div className="text-4xl mb-4">{card.emoji}</div>
+                <h3 className="font-black text-red-700 text-lg mb-2">{card.title}</h3>
+                <p className="text-red-500/80 text-sm leading-relaxed">"{card.text}"</p>
+              </motion.div>
+            ))}
+          </div>
+
+          <div className="max-w-5xl mx-auto">
+            <motion.div
+              initial={{ opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.45 }}
+              className="bg-green-50 border border-green-200 rounded-3xl p-8 md:p-10 shadow-[0_4px_32px_rgba(16,185,129,0.12)]"
+            >
+              <div className="flex flex-col md:flex-row gap-8 items-start">
+                <div className="flex-1">
+                  <div className="text-4xl mb-3">🔬</div>
+                  <h3 className="font-black text-green-800 text-2xl mb-3 leading-tight">A Solução Divertida Para Aprender Brincando</h3>
+                  <p className="text-green-700 leading-relaxed mb-6">"Com as Dinâmicas Científicas, as crianças se divertem enquanto aprendem de forma criativa, prática e educativa."</p>
+                  <div className="grid grid-cols-2 gap-3">
+                    {[
+                      "Experiências divertidas",
+                      "Aprendizado na prática",
+                      "Atividades longe das telas",
+                      "Criatividade e curiosidade",
+                    ].map((item, i) => (
+                      <div key={i} className="flex items-center gap-2 text-green-800 text-sm font-semibold">
+                        <div className="w-5 h-5 rounded-full bg-green-500 flex items-center justify-center shrink-0">
+                          <Check size={12} className="text-white" strokeWidth={3} />
+                        </div>
+                        {item}
+                      </div>
+                    ))}
+                  </div>
+                </div>
+                <div className="hidden md:flex flex-col items-center justify-center bg-green-100 rounded-2xl p-8 text-center min-w-[180px]">
+                  <span className="text-6xl mb-3">🎉</span>
+                  <p className="text-green-800 font-black text-lg leading-tight">Crianças aprendem<br/>brincando!</p>
+                </div>
+              </div>
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
       {/* 4. DEPOIMENTOS */}
       <section className="py-20 bg-gradient-to-b from-white to-gray-50">
         <div className="container mx-auto px-4">
