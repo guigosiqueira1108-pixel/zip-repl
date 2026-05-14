@@ -558,7 +558,7 @@ export default function Home() {
           >
             QUERO MINHAS DINÂMICAS PRONTAS
           </Button>
-          <p className="text-blue-200 text-sm mt-5">
+          <p className="text-white text-sm mt-5">
             Clique acima e tenha acesso imediato às dinâmicas que estão transformando o aprendizado em todo o Brasil.
           </p>
         </div>
