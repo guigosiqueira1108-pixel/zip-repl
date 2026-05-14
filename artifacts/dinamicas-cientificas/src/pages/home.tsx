@@ -24,37 +24,6 @@ export default function Home() {
       
       {/* 1. HERO SECTION */}
       <section className="relative w-full overflow-hidden bg-gradient-to-b from-[#1E3A8A] via-[#2E1065] to-[#4C1D95] text-white pt-20 pb-32">
-        {/* Floating Background Elements */}
-        <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <motion.div 
-            animate={{ y: [0, -20, 0], rotate: [0, 10, 0] }} 
-            transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
-            className="absolute top-20 left-10 text-yellow-400 opacity-60"
-          >
-            <Star size={48} />
-          </motion.div>
-          <motion.div 
-            animate={{ y: [0, 30, 0], x: [0, 20, 0] }} 
-            transition={{ duration: 7, repeat: Infinity, ease: "easeInOut" }}
-            className="absolute top-8 right-6 text-purple-400 opacity-30 hidden sm:block"
-          >
-            <Atom size={64} />
-          </motion.div>
-          <motion.div 
-            animate={{ y: [0, -40, 0] }} 
-            transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-            className="absolute bottom-20 left-1/4 text-green-400 opacity-40"
-          >
-            <FlaskConical size={56} />
-          </motion.div>
-          <motion.div 
-            animate={{ x: [-20, 20, -20], y: [0, 10, 0] }} 
-            transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
-            className="absolute bottom-40 right-10 text-pink-400 opacity-50"
-          >
-            <Rocket size={72} />
-          </motion.div>
-        </div>
 
         <div className="container mx-auto px-4 relative z-10">
           <div className="flex flex-col lg:flex-row items-center gap-12">
