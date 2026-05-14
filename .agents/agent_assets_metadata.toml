@@ -12,3 +12,15 @@ id = "lHumX2HFH9-TbjMTZu8Ea"
 uri = "file://artifacts/dinamicas-cientificas/src/assets/images/children-science.png"
 type = "image"
 title = "Happy children science experiment"
+
+[[generated]]
+id = "czXD3rRIM5gw2l1re7VmU"
+uri = "file://attached_assets/generated_images/3d_premium_digital_ebook_0483.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "vm3i_53mTKevf4Wnl25sk"
+uri = "file://attached_assets/generated_images/happy_brazilian_children_doing_4d15.png"
+type = "image"
+title = "generated_image"

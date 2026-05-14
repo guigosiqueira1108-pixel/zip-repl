@@ -116,7 +116,7 @@ export default function Home() {
               >
                 <div className="absolute inset-0 bg-blue-500 rounded-full blur-3xl opacity-30 mix-blend-screen"></div>
                 <img 
-                  src="/src/assets/images/product-mockup.png" 
+                  src="/images/product-mockup.png" 
                   alt="100 Dinâmicas Científicas Digital Book" 
                   className="relative z-10 w-full drop-shadow-2xl hover:scale-105 transition-transform duration-500"
                 />
@@ -209,7 +209,7 @@ export default function Home() {
             <div className="flex-1 w-full relative">
               <div className="absolute inset-0 bg-gradient-to-tr from-blue-400 to-purple-400 rounded-[40px] transform rotate-3 scale-105 opacity-20"></div>
               <img 
-                src="/src/assets/images/children-science.png" 
+                src="/images/children-science.png" 
                 alt="Crianças fazendo experiências científicas em casa" 
                 className="relative z-10 w-full rounded-[40px] shadow-2xl border-4 border-white"
               />
