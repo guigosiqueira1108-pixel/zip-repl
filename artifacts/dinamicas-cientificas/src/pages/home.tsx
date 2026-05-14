@@ -471,7 +471,7 @@ export default function Home() {
                       { icon: Lightbulb, label: "Para Ensino Fundamental e Médio", color: "text-yellow-500" },
                       { icon: BrainCircuit, label: "Alinhado às diretrizes da BNCC", color: "text-orange-500" },
                       { icon: Heart, label: "Suporte 24h", color: "text-pink-500" },
-                      { icon: ShieldCheck, label: "Garantia de 7 dias", color: "text-[#1E3A8A]" },
+                      { icon: ShieldCheck, label: "Garantia de 14 dias", color: "text-[#1E3A8A]" },
                     ].map((feat, i) => (
                       <div key={i} className="flex items-center gap-3">
                         <div className={`w-7 h-7 rounded-full bg-gray-100 flex items-center justify-center shrink-0 ${feat.color}`}>
@@ -507,10 +507,10 @@ export default function Home() {
           <div className="max-w-4xl mx-auto bg-gradient-to-r from-blue-50 to-indigo-50 rounded-[40px] p-8 md:p-12 flex flex-col md:flex-row items-center gap-8 border border-blue-100">
             <div className="w-32 h-32 shrink-0 bg-white rounded-full flex items-center justify-center shadow-xl border-4 border-yellow-400 relative">
               <ShieldCheck size={64} className="text-[#1E3A8A]" />
-              <div className="absolute -bottom-3 bg-yellow-400 text-[#1E3A8A] text-xs font-bold px-3 py-1 rounded-full uppercase">7 Dias</div>
+              <div className="absolute -bottom-3 bg-yellow-400 text-[#1E3A8A] text-xs font-bold px-3 py-1 rounded-full uppercase">14 Dias</div>
             </div>
             <div className="text-center md:text-left">
-              <h2 className="text-2xl md:text-3xl font-black text-[#1E3A8A] mb-3">Garantia Incondicional de 7 Dias</h2>
+              <h2 className="text-2xl md:text-3xl font-black text-[#1E3A8A] mb-3">Garantia Incondicional de 14 Dias</h2>
               <p className="text-gray-600 text-lg">
                 Se você ou sua criança não amarem o material, basta enviar um único e-mail e devolveremos 100% do seu dinheiro. Sem perguntas, sem burocracia. O risco é todo nosso.
               </p>
@@ -531,7 +531,7 @@ export default function Home() {
               { q: "Como vou receber o produto?", a: "Assim que o pagamento for aprovado, você receberá um e-mail com o link de acesso imediato para baixar todo o material em PDF." },
               { q: "O produto é físico?", a: "Não, este é um produto 100% digital. Você não receberá nada em sua casa. Isso permite que você tenha acesso imediato e o custo seja muito menor." },
               { q: "Funciona no celular?", a: "Sim! O arquivo em PDF pode ser aberto em qualquer celular, tablet ou computador. Você pode ler as instruções diretamente da tela." },
-              { q: "Tem garantia?", a: "Sim, você tem 7 dias de garantia incondicional. Se não gostar, devolvemos 100% do seu dinheiro sem nenhuma pergunta." },
+              { q: "Tem garantia?", a: "Sim, você tem 14 dias de garantia incondicional. Se não gostar, devolvemos 100% do seu dinheiro sem nenhuma pergunta." },
               { q: "Para crianças de qual idade?", a: "As dinâmicas são recomendadas para crianças de 4 a 12 anos, sempre com a supervisão e participação de um adulto." },
               { q: "Preciso imprimir?", a: "Não é obrigatório. Você pode visualizar tudo pelas telas. Porém, alguns pais preferem imprimir os bônus e o quadro de missões para as crianças pintarem." },
             ].map((faq, i) => (
