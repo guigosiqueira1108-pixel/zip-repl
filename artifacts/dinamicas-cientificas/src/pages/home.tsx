@@ -205,31 +205,31 @@ export default function Home() {
           <div className="flex flex-col lg:flex-row justify-center gap-6 max-w-5xl mx-auto items-stretch">
 
             {/* PLANO BÁSICO */}
-            <div className="flex-1 bg-white/10 backdrop-blur border-2 border-white/20 rounded-2xl p-6 flex flex-col" data-testid="card-plan-basic">
+            <div className="flex-1 bg-white border-2 border-gray-200 rounded-2xl p-6 flex flex-col" data-testid="card-plan-basic">
               <div className="mb-4">
-                <span className="text-xs font-bold uppercase tracking-widest text-blue-200">Versão Essencial</span>
-                <h3 className="text-xl font-bold text-white mt-1">PLANO BÁSICO</h3>
+                <span className="text-xs font-bold uppercase tracking-widest text-gray-400">Versão Essencial</span>
+                <h3 className="text-xl font-bold text-[#1E3A8A] mt-1">PLANO BÁSICO</h3>
               </div>
               <div className="mb-5">
-                <span className="text-white/50 line-through text-sm block">De R$ 97,00</span>
-                <div className="flex items-baseline text-white">
+                <span className="text-gray-400 line-through text-sm block">De R$ 97,00</span>
+                <div className="flex items-baseline text-[#1E3A8A]">
                   <span className="text-lg font-bold mr-1">R$</span>
                   <span className="text-5xl font-black">9,90</span>
                 </div>
               </div>
               <ul className="space-y-3 mb-6 flex-1">
                 {["+100 Dinâmicas Científicas", "Acesso Imediato", "Passo a Passo Simples"].map((item, i) => (
-                  <li key={i} className="flex items-center gap-2 text-white/80 text-sm">
-                    <div className="w-5 h-5 rounded-full bg-white/20 flex items-center justify-center shrink-0">
-                      <Check size={12} className="text-white" />
+                  <li key={i} className="flex items-center gap-2 text-gray-700 text-sm">
+                    <div className="w-5 h-5 rounded-full bg-green-100 flex items-center justify-center shrink-0">
+                      <Check size={12} className="text-green-600" />
                     </div>
                     {item}
                   </li>
                 ))}
-                <li className="flex items-center gap-2 text-white/30 text-sm line-through">
+                <li className="flex items-center gap-2 text-gray-300 text-sm line-through">
                   <SearchX size={14} className="shrink-0" /> Bônus exclusivos
                 </li>
-                <li className="flex items-center gap-2 text-white/30 text-sm line-through">
+                <li className="flex items-center gap-2 text-gray-300 text-sm line-through">
                   <SearchX size={14} className="shrink-0" /> Atualizações futuras
                 </li>
               </ul>
