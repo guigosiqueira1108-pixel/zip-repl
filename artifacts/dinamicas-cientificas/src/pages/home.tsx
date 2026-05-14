@@ -546,7 +546,7 @@ export default function Home() {
       </section>
 
       {/* CTA FINAL */}
-      <section className="py-16 bg-gradient-to-br from-[#1E3A8A] to-[#7C3AED] text-white text-center">
+      <section className="py-16 bg-white text-center">
         <div className="container mx-auto px-4 max-w-2xl">
           <Button
             onClick={scrollToPricing}
@@ -555,14 +555,14 @@ export default function Home() {
           >
             QUERO MINHAS DINÂMICAS PRONTAS
           </Button>
-          <p className="text-white text-sm mt-5">
+          <p className="text-gray-500 text-sm mt-5">
             Clique acima e tenha acesso imediato às dinâmicas que estão transformando o aprendizado em todo o Brasil.
           </p>
         </div>
       </section>
 
       {/* 8. RODAPÉ */}
-      <footer className="bg-slate-900 text-slate-400 py-12 text-center border-t-4 border-[#FCD34D]">
+      <footer className="bg-slate-900 text-slate-400 py-12 text-center">
         <div className="container mx-auto px-4">
           <div className="flex justify-center items-center gap-2 text-white mb-6">
             <Lock size={18} className="text-green-400" />
