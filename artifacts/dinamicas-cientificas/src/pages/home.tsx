@@ -17,7 +17,7 @@ import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import UpgradePopup from "@/components/UpgradePopup";
 
 const CHECKOUT_BASIC = "https://ggcheckout.app/checkout/v4/LqM7nXKdcfj9D2Mavwy8";
-const CHECKOUT_COMPLETE = "#";
+const CHECKOUT_COMPLETE = "https://ggcheckout.app/checkout/v4/eDLzhDYT0C256BFr6fDZ";
 const VSL_URL = "/images/vsl.mp4";
 
 export default function Home() {
