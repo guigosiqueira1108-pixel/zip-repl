@@ -407,10 +407,12 @@ export default function Home() {
                   {/* Header + Price */}
                   <div className="mb-6 text-center">
                     <h3 className="text-2xl font-black text-[#1E3A8A] mb-1">PLANO COMPLETO</h3>
-                    <div className="flex items-baseline justify-center gap-1 mt-3">
-                      <span className="text-gray-400 line-through text-base mr-2">R$ 197,00</span>
-                      <span className="text-lg font-bold text-gray-800">R$</span>
-                      <span className="text-6xl font-black text-[#1E3A8A] leading-none">27,00</span>
+                    <div className="mt-3">
+                      <span className="text-gray-400 line-through text-sm block">De R$ 197,00</span>
+                      <div className="flex items-baseline justify-center text-[#1E3A8A]">
+                        <span className="text-lg font-bold mr-1">R$</span>
+                        <span className="text-5xl font-black">27,00</span>
+                      </div>
                     </div>
                   </div>
 
