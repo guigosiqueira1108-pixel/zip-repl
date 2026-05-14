@@ -168,16 +168,17 @@ export default function Home() {
       </section>
 
       {/* 3.5 DOR + SOLUÇÃO */}
-      <section className="py-20 bg-white">
+      <section className="py-20 bg-gray-50">
         <div className="container mx-auto px-4">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <h2 className="text-3xl md:text-4xl font-black text-[#1E3A8A] leading-tight">
-              Seu Filho Também <span className="text-red-500">Está Assim?</span>
+              Seu Filho Também <span className="text-red-600">Está Assim?</span>
             </h2>
-            <p className="text-gray-500 mt-3 text-base">Se você se identificou com alguma situação abaixo, temos a solução perfeita.</p>
+            <p className="text-gray-600 mt-3 text-base font-medium">Se você se identificou com alguma situação abaixo, temos a solução perfeita.</p>
           </div>
 
-          <div className="max-w-5xl mx-auto grid md:grid-cols-3 gap-5 mb-6">
+          {/* Pain cards */}
+          <div className="max-w-5xl mx-auto grid md:grid-cols-3 gap-5 mb-5">
             {[
               { emoji: "📱", title: "Muito tempo no celular", text: "Seu filho passa horas nas telas e perde o interesse por atividades educativas?" },
               { emoji: "😩", title: "Falta de atividades criativas", text: "Difícil encontrar brincadeiras que realmente prendam a atenção das crianças." },
@@ -189,28 +190,47 @@ export default function Home() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: i * 0.1 }}
-                className="bg-red-50 border border-red-100 rounded-3xl p-7 shadow-sm hover:shadow-md transition-all"
+                className="bg-red-600 border-2 border-red-700 rounded-2xl p-7 shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all"
               >
-                <div className="text-4xl mb-4">{card.emoji}</div>
-                <h3 className="font-black text-red-700 text-lg mb-2">{card.title}</h3>
-                <p className="text-red-500/80 text-sm leading-relaxed">"{card.text}"</p>
+                <div className="flex items-center gap-3 mb-4">
+                  <div className="w-10 h-10 rounded-full bg-red-800/40 flex items-center justify-center text-xl shrink-0">
+                    ❌
+                  </div>
+                  <h3 className="font-black text-white text-lg leading-tight">{card.title}</h3>
+                </div>
+                <p className="text-red-100 text-sm leading-relaxed font-medium">"{card.text}"</p>
               </motion.div>
             ))}
           </div>
 
+          {/* Divider arrow */}
+          <div className="max-w-5xl mx-auto flex items-center justify-center gap-4 mb-5">
+            <div className="flex-1 h-px bg-gray-300" />
+            <div className="flex flex-col items-center gap-1">
+              <span className="text-2xl">👇</span>
+              <span className="text-xs font-black uppercase tracking-widest text-gray-500">A solução</span>
+            </div>
+            <div className="flex-1 h-px bg-gray-300" />
+          </div>
+
+          {/* Solution card */}
           <div className="max-w-5xl mx-auto">
             <motion.div
               initial={{ opacity: 0, y: 24 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.45 }}
-              className="bg-green-50 border border-green-200 rounded-3xl p-8 md:p-10 shadow-[0_4px_32px_rgba(16,185,129,0.12)]"
+              className="bg-emerald-600 border-2 border-emerald-700 rounded-2xl p-8 md:p-10 shadow-lg shadow-emerald-200"
             >
               <div className="flex flex-col md:flex-row gap-8 items-start">
                 <div className="flex-1">
-                  <div className="text-4xl mb-3">🔬</div>
-                  <h3 className="font-black text-green-800 text-2xl mb-3 leading-tight">A Solução Divertida Para Aprender Brincando</h3>
-                  <p className="text-green-700 leading-relaxed mb-6">"Com as Dinâmicas Científicas, as crianças se divertem enquanto aprendem de forma criativa, prática e educativa."</p>
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className="w-10 h-10 rounded-full bg-emerald-800/40 flex items-center justify-center text-xl shrink-0">
+                      ✅
+                    </div>
+                    <h3 className="font-black text-white text-2xl leading-tight">A Solução Divertida Para Aprender Brincando</h3>
+                  </div>
+                  <p className="text-emerald-100 leading-relaxed mb-6 font-medium">"Com as Dinâmicas Científicas, as crianças se divertem enquanto aprendem de forma criativa, prática e educativa."</p>
                   <div className="grid grid-cols-2 gap-3">
                     {[
                       "Experiências divertidas",
@@ -218,18 +238,18 @@ export default function Home() {
                       "Atividades longe das telas",
                       "Criatividade e curiosidade",
                     ].map((item, i) => (
-                      <div key={i} className="flex items-center gap-2 text-green-800 text-sm font-semibold">
-                        <div className="w-5 h-5 rounded-full bg-green-500 flex items-center justify-center shrink-0">
-                          <Check size={12} className="text-white" strokeWidth={3} />
+                      <div key={i} className="flex items-center gap-2 text-white text-sm font-bold">
+                        <div className="w-5 h-5 rounded-full bg-white/30 flex items-center justify-center shrink-0">
+                          <Check size={12} className="text-white" strokeWidth={3.5} />
                         </div>
                         {item}
                       </div>
                     ))}
                   </div>
                 </div>
-                <div className="hidden md:flex flex-col items-center justify-center bg-green-100 rounded-2xl p-8 text-center min-w-[180px]">
+                <div className="hidden md:flex flex-col items-center justify-center bg-emerald-800/30 rounded-2xl p-8 text-center min-w-[180px] border border-emerald-500/40">
                   <span className="text-6xl mb-3">🎉</span>
-                  <p className="text-green-800 font-black text-lg leading-tight">Crianças aprendem<br/>brincando!</p>
+                  <p className="text-white font-black text-lg leading-tight">Crianças aprendem<br/>brincando!</p>
                 </div>
               </div>
             </motion.div>
